@@ -1,0 +1,32 @@
+[
+  {
+    "id": "diadochi-301bce",
+    "title": "Erede di Alessandro",
+    "wiki": "Battle_of_Ipsus",
+    "claimants": [
+      { "name": "Kingdom of Lysimachus", "fromYear": -301, "label": "Regno di Lisimaco" },
+      { "name": "Ptolemaic Kingdom", "fromYear": -301, "label": "Regno Tolemaico" },
+      { "name": "Seleucid Empire", "fromYear": -301, "label": "Impero Seleucide" }
+    ]
+  },
+  {
+    "id": "tre-regni-cina-238",
+    "title": "Mandato del Cielo",
+    "wiki": "Three_Kingdoms",
+    "claimants": [
+      { "name": "Cao Wei", "fromYear": 238, "label": "Wei" },
+      { "name": "Shu Han", "fromYear": 238, "label": "Shu Han" },
+      { "name": "Eastern Wu", "fromYear": 238, "label": "Wu Orientale" }
+    ]
+  },
+  {
+    "id": "eredi-di-roma-1188",
+    "title": "Erede di Roma",
+    "wiki": "Translatio_imperii",
+    "claimants": [
+      { "name": "Holy Roman Empire", "fromYear": 1188, "label": "Sacro Romano Impero" },
+      { "name": "Byzantine Empire", "fromYear": 1192, "label": "Impero Bizantino" },
+      { "name": "Second Bulgarian Empire", "fromYear": 1192, "label": "Secondo Impero Bulgaro" }
+    ]
+  }
+]

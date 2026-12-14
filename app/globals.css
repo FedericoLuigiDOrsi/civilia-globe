@@ -1,0 +1,757 @@
+/* ── Brand tokens ─────────────────────────────────────────────────
+   Civilia Design System — palcoscenico illuminato (blu notte, non nero).
+   Fonte: Brand Board 2026-06-08, rivisto 2026-09-18 (vedi PRODUCT.md,
+   Brand Personality). Due voci: Syne (monumento) + Space Mono (terminale).
+   ────────────────────────────────────────────────────────────────── */
+:root {
+  /* Stage */
+  --bg:   #0d1526;
+  --ink:  #e9ecf5;
+  --dim:  rgba(233, 236, 245, 0.38);
+
+  /* Oro macchina / oro acceso (l'unica voce cromatica sul palco) */
+  --gold:       #d4a017;   /* bordi, progress, stati attivi */
+  --gold-lit:   #f3c969;   /* anno display, testo attivo, glow */
+  --gold-glow:  rgba(243, 201, 105, 0.38);
+
+  /* Font stacks */
+  --font-display-stack: var(--font-display), 'Syne', 'Arial Black', sans-serif;
+  --font-ui-stack:      var(--font-ui), 'Space Mono', ui-monospace, 'SFMono-Regular', monospace;
+
+  /* Colori categoria eventi (cartografici, curati) */
+  --cat-founding:  #4B86D6;
+  --cat-empire:    #CE945B;
+  --cat-battle:    #D75A52;
+  --cat-conquest:  #E2682F;
+  --cat-discovery: #2EB6D2;
+  --cat-wonder:    #E0B852;
+  --cat-collapse:  #8A9298;
+  --cat-other:     #5FA37A;
+
+  /* Spacing scale (4px base) */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-std: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-fast: 0.12s;
+  --dur-base: 0.2s;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  height: 100%;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-ui-stack);
+  overflow: hidden;
+}
+
+#__next, main { height: 100%; }
+
+/* ── HUD (wordmark + tagline) ─────────────────────────────────── */
+.hud {
+  position: absolute;
+  top: 22px;
+  left: 24px;
+  z-index: 10;
+  pointer-events: none;
+  animation: civ-fade-up 0.9s 0.35s var(--ease-out) both;
+}
+.hud h1 {
+  font-family: var(--font-display-stack);
+  font-weight: 800;
+  font-size: 21px;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.hud p {
+  font-family: var(--font-ui-stack);
+  font-size: 11px;
+  color: var(--dim);
+  margin-top: 5px;
+  letter-spacing: 0.04em;
+}
+
+/* ── Errore fetch dati (territori/eventi) — avviso minimale + retry ─── */
+.data-error {
+  position: fixed;
+  top: 22px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 15;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 14px 9px 16px;
+  background: rgba(10, 12, 20, 0.82);
+  border: 1px solid rgba(212, 160, 23, 0.3);
+  border-radius: 12px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  font-family: var(--font-ui-stack);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  color: var(--dim);
+  animation: civ-fade 0.4s var(--ease-out) both;
+}
+.data-error button {
+  background: rgba(212, 160, 23, 0.14);
+  border: 1px solid rgba(212, 160, 23, 0.4);
+  border-radius: 8px;
+  padding: 5px 12px;
+  color: var(--gold-lit);
+  font-family: var(--font-ui-stack);
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  transition: background var(--dur-fast) var(--ease-std);
+}
+.data-error button:hover { background: rgba(212, 160, 23, 0.24); }
+
+/* ── Anno readout (cifra-monumento) ───────────────────────────── */
+.year-readout {
+  position: absolute;
+  bottom: 36px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  pointer-events: none;
+  user-select: none;
+  animation: civ-fade-up-cx 1s 0.7s var(--ease-out) both;
+}
+/* Il numero dell'anno — Syne Bold, grande, oro acceso */
+.year-readout .year-big {
+  font-family: var(--font-display-stack);
+  font-weight: 700;
+  font-size: clamp(38px, 5vw, 56px);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.005em;
+  line-height: 1;
+  color: var(--gold-lit);
+  text-shadow: 0 0 22px var(--gold-glow);
+}
+/* Suffisso a.C./d.C. — reso in Space Mono piccolo come da brand board */
+.year-readout .year-big .year-era {
+  font-family: var(--font-ui-stack);
+  font-weight: 400;
+  font-size: 0.38em;
+  letter-spacing: 0.05em;
+  vertical-align: middle;
+  color: var(--gold-lit);
+}
+/* year-hint rimosso (Duo Concilio Watts/Girard, 2026-09-18): un'etichetta
+   che spiega come si interagisce confessa che l'interazione non e'
+   leggibile — nessuna dissolvenza cura quel difetto, va tolta.
+   year-count promosso alla stessa famiglia visiva del filo d'oro: e'
+   contenuto (l'unico segno mimetico non clonabile dei tre), non chrome. */
+.year-readout .year-count {
+  font-family: var(--font-ui-stack);
+  font-size: 12px;
+  color: var(--gold-lit);
+  opacity: 0.85;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-top: 6px;
+}
+
+/* ── Loading ──────────────────────────────────────────────────── */
+.loading {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--dim);
+  font-family: var(--font-ui-stack);
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* ── Telecomando "macchina del tempo" ─────────────────────────── */
+/* Visibilita' binaria (Duo Concilio Watts/Girard, 2026-09-18): presente o
+   assente, mai un'opacita' intermedia — "cio' che si intravede si desidera
+   piu' di cio' che si vede". Nessuna transition: il trigger e' l'intenzione
+   (il puntatore sul globo), non un timer, quindi non c'e' un momento da
+   ammorbidire. */
+.time-machine.time-machine-hidden {
+  display: none; /* specificita' doppia apposta: non dipendere dall'ordine
+                     nel file rispetto a .time-machine e alle sue media query */
+}
+.time-machine {
+  position: absolute;
+  top: 50%;
+  right: 28px;
+  transform: translateY(-50%);
+  z-index: 20;
+  width: 198px;
+  max-width: calc(100vw - 32px);
+  padding: 18px 18px 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 13px;
+  background: rgba(10, 12, 20, 0.72);
+  border: 1px solid rgba(212, 160, 23, 0.28);
+  border-radius: 16px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.5), inset 0 0 0 1px rgba(255, 255, 255, 0.02);
+  user-select: none;
+  animation: civ-fade 1s 1.05s ease-out both;
+}
+/* Anno nel telecomando — Syne Bold, oro acceso. Solo mobile: su desktop
+   duplica la lettura grande sotto il globo (.year-readout), quindi parte
+   nascosta qui e si riaccende nel breakpoint ≤820px sotto (unica lettura
+   dell'anno rimasta lì, .year-readout si nasconde del tutto). */
+.tm-display {
+  display: none;
+  font-family: var(--font-display-stack);
+  font-size: 29px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  font-variant-numeric: tabular-nums;
+  color: var(--gold-lit);
+  text-shadow: 0 0 22px rgba(243, 201, 105, 0.4);
+}
+.tm-jog {
+  cursor: ns-resize;
+  touch-action: none;
+  display: grid;
+  place-items: center;
+}
+.tm-jog svg { display: block; }
+.tm-jog-ring { fill: none; stroke: rgba(212, 160, 23, 0.22); stroke-width: 1.5; }
+.tm-jog-hub {
+  fill: rgba(212, 160, 23, 0.05);
+  stroke: rgba(212, 160, 23, 0.3);
+  stroke-width: 1;
+}
+.tm-tick { stroke: rgba(243, 201, 105, 0.5); stroke-width: 1.5; stroke-linecap: round; }
+.tm-tick-major { stroke: rgba(243, 201, 105, 0.85); stroke-width: 1.8; }
+.tm-jog-index { fill: var(--gold-lit); }
+/* Step buttons — Space Mono */
+.tm-steps { display: flex; gap: 6px; }
+.tm-steps button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  width: 36px;
+  height: 30px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  font-family: var(--font-ui-stack);
+  cursor: pointer;
+  transition: background var(--dur-fast) var(--ease-std),
+              border-color var(--dur-fast) var(--ease-std);
+}
+.tm-step-arrow { color: var(--ink); font-size: 15px; line-height: 1; }
+/* Ampiezza del salto (10/100), sempre visibile — prima solo nel title al
+   hover, quindi invisibile su touch dove i quattro pulsanti sono l'unico
+   modo di cambiare anno (il jog .tm-jog è nascosto sotto 820px). Riusa lo
+   step tipografico "label" del brand board (10px Space Mono) invece di
+   inventarne uno nuovo — tracking ridotto perché sono cifre, non parole. */
+.tm-step-n {
+  color: var(--dim);
+  font-size: 10px;
+  line-height: 1;
+  letter-spacing: 0.02em;
+}
+.tm-steps button:hover {
+  background: rgba(212, 160, 23, 0.14);
+  border-color: rgba(212, 160, 23, 0.4);
+}
+.tm-steps button:active { background: rgba(212, 160, 23, 0.24); }
+.tm-steps button:focus-visible {
+  outline: 2px solid var(--gold-lit);
+  outline-offset: 2px;
+}
+/* Progress bar */
+.tm-progress {
+  position: relative;
+  width: 100%;
+  height: 3px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.06);
+}
+.tm-progress span { display: block; height: 100%; background: var(--gold); border-radius: 2px; }
+/* Filo d'oro: quanto e' largo un secolo umano sull'intera scala del tempo
+   navigabile — sempre incollato al bordo destro (vedi tm-you-are-here). */
+/* Peso visivo elevato il 2026-09-18 (Concilio estetica, raffinamento di
+   Girard: un solo elemento dominante, non un audit generico) — il filo
+   deve leggersi come firma d'autore, non come un arrotondamento di CSS.
+   Stesso ingombro di prima (non e' nuovo chrome), luce propria diversa
+   dal semplice avanzamento dell'anno.
+   Selettore .tm-progress .tm-life-thread (non .tm-life-thread da solo):
+   la regola generica ".tm-progress span" sopra ha specificita' classe+tag,
+   che batteva silenziosamente altezza/colore/radius qui sotto — il filo
+   non è mai stato realmente "acceso", solo il glow (box-shadow) filtrava. */
+.tm-progress .tm-life-thread {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  min-width: 3px; /* prima 2px: sotto la soglia di "firma", non solo "non invisibile" */
+  background: var(--gold-lit);
+  opacity: 0.9;
+  border-radius: 2px;
+  box-shadow: 0 0 5px var(--gold-glow);
+  cursor: default;
+}
+/* "Sei qui": punto fisso sul bordo destro della barra, l'oggi rispetto
+   a qualunque anno si stia scorrendo. Nessuna etichetta permanente: la
+   posizione e' l'argomento (vedi Kill Criteria "you-are-here" nel
+   Concilio) — il title e' solo al hover, non una didascalia sempre attiva.
+   Stesso motivo del selettore composto sopra: senza ".tm-progress" davanti,
+   ".tm-progress span" vinceva su altezza/border-radius/colore e il "sei
+   qui" renderizzava come un ovale piatto 6x3 (o 8x4 su mobile), mai un
+   cerchio. */
+.tm-progress .tm-you-are-here {
+  position: absolute;
+  top: 50%;
+  right: -1.5px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--gold-lit);
+  transform: translateY(-50%);
+  box-shadow: 0 0 8px 1px var(--gold-glow);
+  cursor: default;
+}
+/* Mode tools (Tempo / Vista) — Space Mono */
+.tm-mode { display: flex; width: 100%; gap: 8px; }
+.tm-tool {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 10px 4px 8px;
+  border-radius: 10px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: var(--dim);
+  font-family: var(--font-ui-stack);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  transition: background var(--dur-base) var(--ease-std),
+              color var(--dur-base) var(--ease-std),
+              border-color var(--dur-base) var(--ease-std);
+}
+.tm-tool svg { opacity: 0.85; transition: opacity var(--dur-base) var(--ease-std); }
+.tm-tool:hover {
+  color: var(--ink);
+  border-color: rgba(212, 160, 23, 0.35);
+  background: rgba(212, 160, 23, 0.08);
+}
+.tm-tool.active {
+  background: rgba(212, 160, 23, 0.16);
+  border-color: rgba(212, 160, 23, 0.55);
+  color: var(--gold-lit);
+}
+.tm-tool.active svg { opacity: 1; }
+.tm-tool:focus-visible {
+  outline: 2px solid var(--gold-lit);
+  outline-offset: 2px;
+}
+/* ── Desktop stretto / tablet ──────────────────────────────────── */
+@media (max-width: 1024px) and (min-width: 821px) {
+  .time-machine { right: 16px; }
+}
+
+/* ── Mobile / tablet verticale: barra in basso ─────────────────── */
+@media (max-width: 820px) {
+  .time-machine {
+    top: auto;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    transform: none;
+    width: 100%;
+    max-width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 9px 14px;
+    padding: 12px 16px calc(12px + env(safe-area-inset-bottom, 0px));
+    border-radius: 16px 16px 0 0;
+    border-bottom: none;
+    border-left: none;
+    border-right: none;
+  }
+  .tm-jog { display: none; }
+
+  .tm-display { display: block; order: 1; width: 100%; text-align: center; font-size: 23px; }
+  .tm-steps { order: 2; }
+  /* 44px: target touch minimo (PRODUCT.md, Accessibility) — sotto 820px il
+     jog .tm-jog è nascosto, questi 4 pulsanti sono l'unico controllo tempo. */
+  .tm-steps button { width: 44px; height: 44px; }
+  .tm-step-arrow { font-size: 18px; }
+  .tm-step-n { font-size: 9px; }
+  .tm-mode { order: 3; width: auto; gap: 8px; }
+  .tm-tool { flex-direction: row; gap: 7px; padding: 9px 14px; }
+  .tm-tool svg { width: 18px; height: 18px; }
+  .tm-progress { order: 4; width: 100%; height: 4px; }
+
+  /* La barra e' 2x piu' larga che su desktop (schermo intero vs pannello
+     fisso ~160px) ma il filo restava a 3px assoluti: dominanza dimezzata
+     in proporzione. Riportato sopra la soglia desktop (~1.9% della barra). */
+  .tm-progress .tm-life-thread { min-width: 6px; }
+  .tm-progress .tm-you-are-here { width: 8px; height: 8px; right: -2px; }
+
+  .year-readout { display: none; }
+
+  .hud { top: 16px; left: 16px; }
+  .hud h1 { font-size: 17px; }
+}
+
+/* ── Mobile molto stretto ──────────────────────────────────────── */
+@media (max-width: 380px) {
+  /* .tm-steps button eredita i 44px del breakpoint sopra (target touch
+     minimo, PRODUCT.md Accessibility): 4 pulsanti a 44px + gap ci stanno
+     comodi anche a 375px, non serve rimpicciolirli sotto soglia. */
+  .tm-tool { padding: 8px 10px; font-size: 9px; }
+  .tm-tool span { display: none; }
+  .tm-display { font-size: 21px; }
+}
+
+/* ── Drawer di dettaglio (Territorio / Evento) ────────────────────
+   docs/adr/0002-drawer-per-dettaglio-entita.md */
+.drawer-stage {
+  position: fixed;
+  inset: 0;
+  z-index: 25;
+  display: flex;
+  align-items: flex-end;
+  pointer-events: none;
+}
+.drawer {
+  pointer-events: auto;
+  margin: 0 24px 24px;
+  width: 100%;
+  max-width: 480px;
+  padding: 20px 22px 22px;
+  background: rgba(10, 12, 20, 0.82);
+  border: 1px solid rgba(212, 160, 23, 0.28);
+  border-radius: 16px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.5), inset 0 0 0 1px rgba(255, 255, 255, 0.02);
+  transform: translateY(calc(100% + 24px));
+  opacity: 0;
+  transition: transform var(--dur-base) var(--ease-out), opacity var(--dur-fast) var(--ease-out);
+}
+.drawer.open { transform: translateY(0); opacity: 1; }
+
+.drawer-scene {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 6px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+}
+.drawer-scene-note {
+  margin: 0 0 14px;
+  font-family: var(--font-ui-stack);
+  font-size: 10.5px;
+  font-style: italic;
+  color: var(--dim);
+  opacity: 0.7;
+}
+.drawer-head { display: flex; align-items: flex-start; gap: 10px; }
+.drawer-emoji { font-size: 22px; line-height: 1; }
+.drawer-dot {
+  width: 12px; height: 12px; border-radius: 50%;
+  margin-top: 5px; flex: none;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.25);
+}
+.drawer-title {
+  flex: 1;
+  font-family: var(--font-display-stack);
+  font-weight: 700;
+  font-size: 19px;
+  line-height: 1.25;
+  color: var(--ink);
+}
+.drawer-close {
+  background: none; border: none; padding: 2px 4px;
+  font-size: 20px; line-height: 1; cursor: pointer;
+  color: var(--dim);
+}
+.drawer-close:hover { color: var(--ink); }
+.drawer-close:focus-visible {
+  outline: 2px solid var(--gold-lit);
+  outline-offset: 2px;
+}
+.drawer-meta { display: flex; align-items: center; gap: 10px; margin-top: 8px; }
+.drawer-flag {
+  width: 26px; height: 26px;
+  flex: none;
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.14);
+}
+.drawer-flag svg { display: block; width: 100%; height: 100%; }
+.drawer-year {
+  font-family: var(--font-ui-stack);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold-lit);
+}
+.drawer-badge {
+  font-family: var(--font-ui-stack);
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--dim);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  padding: 2px 9px;
+}
+.drawer-desc {
+  margin-top: 12px;
+  font-family: var(--font-ui-stack);
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--dim);
+}
+.drawer-link {
+  display: inline-block;
+  margin-top: 12px;
+  font-family: var(--font-ui-stack);
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--gold-lit);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(243, 201, 105, 0.4);
+}
+.drawer-link:hover { border-color: var(--gold-lit); }
+.drawer-claim {
+  margin-top: 10px;
+  font-family: var(--font-ui-stack);
+  font-size: 12px;
+  font-style: italic;
+  line-height: 1.5;
+  color: var(--dim);
+}
+.drawer-confidence {
+  margin-top: 8px;
+  font-family: var(--font-ui-stack);
+  font-size: 10.5px;
+  letter-spacing: 0.03em;
+  color: var(--dim);
+  opacity: 0.65;
+}
+.drawer-link:focus-visible {
+  outline: 2px solid var(--gold-lit);
+  outline-offset: 2px;
+}
+
+/* Sotto 820px il TimeMachine diventa una barra piena in basso: solleviamo il
+   drawer per non finirci sotto. Altezza approssimata, non misurata — l'area
+   mobile/touch resta da verificare a parte. */
+@media (max-width: 820px) {
+  .drawer-stage { padding-bottom: 128px; }
+  .drawer { margin: 0 12px; max-width: none; }
+}
+
+/* ── Motion d'ingresso ─────────────────────────────────────────── */
+@keyframes civ-fade-up {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes civ-fade-up-cx {
+  from { opacity: 0; transform: translateX(-50%) translateY(14px); }
+  to   { opacity: 1; transform: translateX(-50%) translateY(0); }
+}
+@keyframes civ-fade {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hud, .year-readout, .time-machine { animation: none; }
+}
+
+/* ══ Prototipo stile "puntinato" (dicembre 2026) ═══════════════════════
+   Palette dal brief di progetto: ink #0A0A0A, off-white #F7F7F5,
+   blu cartografico #1A56A0, ciano #0891B2 solo per attivo e hover.
+   Zero gradienti, zero ombre, zero blur. */
+.style-switch {
+  position: absolute;
+  top: 22px;
+  right: 24px;
+  z-index: 12;
+  display: flex;
+  border: 1px solid rgba(247, 247, 245, 0.22);
+}
+.style-switch button {
+  background: transparent;
+  border: 0;
+  color: rgba(247, 247, 245, 0.6);
+  font-family: var(--font-ui-stack);
+  font-size: 12px;
+  padding: 8px 12px;
+  min-height: 34px;
+  cursor: pointer;
+}
+.style-switch button + button { border-left: 1px solid rgba(247, 247, 245, 0.22); }
+.style-switch button:hover { color: #0891B2; }
+.style-switch button.active { background: #F7F7F5; color: #0A0A0A; }
+
+.year-readout.year-readout-dotted { bottom: 138px; }
+.year-readout-dotted .year-big,
+.year-readout-dotted .year-big .year-era { color: #F7F7F5; text-shadow: none; }
+.year-readout-dotted .year-count { color: #0891B2; opacity: 1; }
+
+.ruler-wrap {
+  position: absolute;
+  left: 24px;
+  right: 24px;
+  bottom: 20px;
+  z-index: 11;
+}
+.ruler { display: flex; align-items: flex-end; gap: 16px; user-select: none; }
+.ruler-controls { display: flex; gap: 6px; flex: none; padding-bottom: 22px; }
+.ruler-btn {
+  min-width: 44px;
+  height: 36px;
+  padding: 0 8px;
+  background: transparent;
+  border: 1px solid rgba(247, 247, 245, 0.22);
+  color: #F7F7F5;
+  font-family: var(--font-ui-stack);
+  font-size: 12px;
+  cursor: pointer;
+}
+.ruler-btn:hover { border-color: #0891B2; color: #0891B2; }
+.ruler-btn.active { background: #F7F7F5; color: #0A0A0A; border-color: #F7F7F5; }
+.ruler-btn:focus-visible, .ruler-bar:focus-visible, .ruler-era:focus-visible, .style-switch button:focus-visible {
+  outline: 2px solid #0891B2;
+  outline-offset: 2px;
+}
+.ruler-bar {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  height: 86px;
+  cursor: ew-resize;
+  touch-action: none;
+}
+.ruler-density { position: absolute; left: 0; right: 0; top: 0; height: 34px; }
+.ruler-density span {
+  position: absolute;
+  bottom: 0;
+  background: rgba(247, 247, 245, 0.16);
+  border-right: 1px solid #0A0A0A;
+}
+.ruler-eras { position: absolute; left: 0; right: 0; top: 38px; height: 24px; }
+.ruler-era {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  padding: 0 6px;
+  background: rgba(247, 247, 245, 0.05);
+  border: 0;
+  border-left: 1px solid rgba(247, 247, 245, 0.18);
+  color: rgba(247, 247, 245, 0.55);
+  font-family: var(--font-ui-stack);
+  font-size: 10.5px;
+  text-align: left;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+.ruler-era span { pointer-events: none; }
+.ruler-era:hover { color: #0891B2; }
+.ruler-era.active { color: #F7F7F5; background: rgba(26, 86, 160, 0.35); }
+.ruler-ticks { position: absolute; left: 0; right: 0; top: 66px; height: 20px; }
+.ruler-ticks span {
+  position: absolute;
+  transform: translateX(-50%);
+  font-family: var(--font-ui-stack);
+  font-size: 10px;
+  color: rgba(247, 247, 245, 0.45);
+  white-space: nowrap;
+}
+.ruler-ticks span::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: -4px;
+  height: 4px;
+  border-left: 1px solid rgba(247, 247, 245, 0.3);
+}
+.ruler-cursor {
+  position: absolute;
+  top: 0;
+  height: 64px;
+  width: 0;
+  border-left: 2px solid #0891B2;
+  transform: translateX(-1px);
+  pointer-events: none;
+}
+.ruler-cursor::after {
+  content: '';
+  position: absolute;
+  left: -6px;
+  bottom: -6px;
+  width: 10px;
+  height: 10px;
+  background: #0891B2;
+}
+
+@media (max-width: 820px) {
+  .ruler { flex-direction: column; align-items: stretch; gap: 6px; }
+  .ruler-controls { padding-bottom: 0; justify-content: center; }
+  .ruler-wrap { left: 12px; right: 12px; bottom: 12px; }
+  .ruler-era span { display: none; }
+  .style-switch { top: 14px; right: 12px; }
+}
+
+/* Etichette dei popoli (stile a punti) */
+.terr-labels { position: absolute; inset: 0; pointer-events: none; z-index: 5; overflow: hidden; }
+.terr-label {
+  position: absolute;
+  left: 0;
+  top: 0;
+  opacity: 0;
+  pointer-events: none;
+  user-select: none;
+  white-space: nowrap;
+  font-family: var(--font-ui-stack);
+  font-size: 11.5px;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  color: #F7F7F5;
+  background: rgba(10, 10, 10, 0.82);
+  border: 1px solid rgba(247, 247, 245, 0.16);
+  padding: 4px 6px;
+  transition: opacity 0.2s var(--ease-std);
+}
+@media (max-width: 820px) { .terr-label { font-size: 10.5px; padding: 3px 5px; } }

@@ -1,0 +1,12 @@
+# Source dati grezzi: NON serve nel deploy.
+# I bucket temporali sono già pre-buildati in public/data/cliopatria/
+# (build via scripts/build-cliopatria.mjs). raw_data/ pesa ~160MB → oltre il
+# limite Vercel di 100MB se incluso nell'upload.
+raw_data/
+
+# Doc/preview interni, non serviti dall'app
+docs/
+
+# Artefatti locali
+.next/
+*.log

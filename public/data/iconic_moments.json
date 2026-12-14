@@ -1,0 +1,1042 @@
+[
+  {
+    "year": -7500,
+    "title": "Fondazione di Gerico",
+    "description": "Gerico (Tell es-Sultan) è una delle più antiche città continuamente abitate al mondo, con mura e torre già nel Neolitico pre-ceramico.",
+    "lat": 31.8667,
+    "lon": 35.4444,
+    "event_type": "founding",
+    "entity_id": "neolitico-levante",
+    "emoji": "🏙️"
+  },
+  {
+    "year": -6500,
+    "title": "Çatalhöyük: prima megalopoli neolitica",
+    "description": "La città anatolica di Çatalhöyük raggiunge 8.000 abitanti, con case addossate senza strade e pitture murali straordinarie.",
+    "lat": 37.6667,
+    "lon": 32.8270,
+    "event_type": "founding",
+    "entity_id": "neolitico-anatolia",
+    "emoji": "🏘️"
+  },
+  {
+    "year": -6000,
+    "title": "Diffusione dell'Agricoltura in Europa",
+    "description": "Le pratiche agricole neolitiche si diffondono dal Vicino Oriente verso l'Europa attraverso i Balcani, trasformando le società di cacciatori-raccoglitori.",
+    "lat": 42.0,
+    "lon": 20.0,
+    "event_type": "other",
+    "entity_id": "neolitico-europa",
+    "emoji": "🌾"
+  },
+  {
+    "year": -4000,
+    "title": "Invenzione della Ruota (Mesopotamia)",
+    "description": "La ruota viene inventata in Mesopotamia, probabilmente a Ur, rivoluzionando il trasporto e la produzione ceramica.",
+    "lat": 30.9625,
+    "lon": 46.1031,
+    "event_type": "discovery",
+    "entity_id": "mesopotamia-antica",
+    "emoji": "⚙️"
+  },
+  {
+    "year": -3200,
+    "title": "Invenzione della Scrittura Cuneiforme",
+    "description": "A Uruk, in Sumeria, compaiono le prime tavolette con scrittura cuneiforme: nascono i primi testi amministrativi della storia.",
+    "lat": 31.3222,
+    "lon": 45.6366,
+    "event_type": "discovery",
+    "entity_id": "sumeri",
+    "emoji": "📜"
+  },
+  {
+    "year": -3150,
+    "title": "Unificazione dell'Antico Egitto",
+    "description": "Il faraone Narmer (o Menes) unifica Alto e Basso Egitto, fondando la I Dinastia e lo stato faraonico.",
+    "lat": 26.0,
+    "lon": 32.0,
+    "event_type": "founding",
+    "entity_id": "egitto-antico",
+    "emoji": "𓂀"
+  },
+  {
+    "year": -3000,
+    "title": "Costruzione di Stonehenge (prima fase)",
+    "description": "Inizia la costruzione del celebre sito megalitico di Stonehenge nel Wiltshire, Inghilterra, un osservatorio astronomico e luogo rituale.",
+    "lat": 51.1789,
+    "lon": -1.8262,
+    "event_type": "wonder",
+    "entity_id": "neolitico-britannia",
+    "emoji": "🗿"
+  },
+  {
+    "year": -2686,
+    "title": "Inizio dell'Antico Regno Egizio",
+    "description": "La III Dinastia inaugura l'Antico Regno: inizia l'età dei grandi faraoni costruttori di piramidi, con capitale a Memphis.",
+    "lat": 29.8474,
+    "lon": 31.2517,
+    "event_type": "empire",
+    "entity_id": "egitto-antico",
+    "emoji": "🏺"
+  },
+  {
+    "year": -2560,
+    "title": "Costruzione della Grande Piramide di Giza",
+    "description": "Il faraone Cheope completa la Grande Piramide di Giza, l'unica delle Sette Meraviglie del Mondo Antico ancora in piedi.",
+    "lat": 29.9792,
+    "lon": 31.1342,
+    "event_type": "wonder",
+    "entity_id": "egitto-antico",
+    "emoji": "🔺"
+  },
+  {
+    "year": -2334,
+    "title": "Fondazione dell'Impero Accadico",
+    "description": "Sargon di Accad conquista le città-stato sumeriche e fonda il primo impero della storia, che si estende dal Golfo Persico al Mediterraneo.",
+    "lat": 33.1,
+    "lon": 44.1,
+    "event_type": "empire",
+    "entity_id": "accad",
+    "emoji": "⚔️"
+  },
+  {
+    "year": -2100,
+    "title": "Ziggurat di Ur",
+    "description": "Il re Ur-Nammu costruisce il grande Ziggurat di Ur, monumentale tempio a gradoni dedicato al dio lunare Nanna, simbolo della civiltà sumero-accadica.",
+    "lat": 30.9625,
+    "lon": 46.1031,
+    "event_type": "wonder",
+    "entity_id": "sumeri",
+    "emoji": "🏛️"
+  },
+  {
+    "year": -2000,
+    "title": "Civiltà della Valle dell'Indo: Mohenjo-daro",
+    "description": "Mohenjo-daro raggiunge il suo apice con 40.000 abitanti, fognature, bagni pubblici e urbanistica pianificata: la più sofisticata città del mondo antico.",
+    "lat": 27.3244,
+    "lon": 68.1375,
+    "event_type": "wonder",
+    "entity_id": "civilta-indo",
+    "emoji": "🏗️"
+  },
+  {
+    "year": -1750,
+    "title": "Codice di Hammurabi",
+    "description": "Il re babilonese Hammurabi promulga il primo codice legale completo della storia, 282 leggi incise su una stele di diorite.",
+    "lat": 32.5420,
+    "lon": 44.4210,
+    "event_type": "other",
+    "entity_id": "babilonia",
+    "emoji": "⚖️"
+  },
+  {
+    "year": -1600,
+    "title": "Fondazione dell'Impero Hittita",
+    "description": "Gli Hittiti unificano l'Anatolia sotto Hattusili I, fondando un grande impero che sfiderà l'Egitto per il dominio del Levante.",
+    "lat": 40.0194,
+    "lon": 34.6156,
+    "event_type": "empire",
+    "entity_id": "ittiti",
+    "emoji": "🦁"
+  },
+  {
+    "year": -1550,
+    "title": "Inizio del Nuovo Regno Egizio",
+    "description": "Ahmose I espelle gli Hyksos e fonda il Nuovo Regno, l'età d'oro dell'Egitto faraonico con Tebe come capitale religiosa.",
+    "lat": 25.7189,
+    "lon": 32.6573,
+    "event_type": "empire",
+    "entity_id": "egitto-antico",
+    "emoji": "☀️"
+  },
+  {
+    "year": -1274,
+    "title": "Battaglia di Qadesh",
+    "description": "Ramesse II e Muwatalli II degli Hittiti si scontrano a Qadesh in Siria: la più grande battaglia di carri della storia. Si conclude con il primo trattato di pace scritto.",
+    "lat": 34.5567,
+    "lon": 36.5100,
+    "event_type": "battle",
+    "entity_id": "egitto-antico",
+    "emoji": "⚔️"
+  },
+  {
+    "year": -1200,
+    "title": "Collasso dell'Età del Bronzo",
+    "description": "Un misterioso collasso sistemico distrugge le civiltà micenea, hittita e ugarita. Le cause includono invasioni dei Popoli del Mare, siccità e terremoti.",
+    "lat": 37.0,
+    "lon": 27.0,
+    "event_type": "collapse",
+    "entity_id": "eta-bronzo",
+    "emoji": "💥"
+  },
+  {
+    "year": -1050,
+    "title": "Fondazione della Dinastia Zhou in Cina",
+    "description": "La Dinastia Zhou rovescia i Shang e governa la Cina per oltre 800 anni, ponendo le basi della cultura e filosofia cinese classica.",
+    "lat": 34.2657,
+    "lon": 108.9541,
+    "event_type": "founding",
+    "entity_id": "cina-zhou",
+    "emoji": "🐉"
+  },
+  {
+    "year": -1000,
+    "title": "Fondazione del Regno di Israele",
+    "description": "Sotto il re Davide, le tribù israelite si unificano nel Regno d'Israele con Gerusalemme come capitale, costruendo un'identità religiosa e nazionale.",
+    "lat": 31.7683,
+    "lon": 35.2137,
+    "event_type": "founding",
+    "entity_id": "israele-antico",
+    "emoji": "✡️"
+  },
+  {
+    "year": -814,
+    "title": "Fondazione di Cartagine",
+    "description": "La principessa fenicia Didone (Elissa) fonda Cartagine sulle coste del Nord Africa, che diventerà la potenza commerciale dominante del Mediterraneo occidentale.",
+    "lat": 36.8529,
+    "lon": 10.3233,
+    "event_type": "founding",
+    "entity_id": "cartagine",
+    "emoji": "⚓"
+  },
+  {
+    "year": -753,
+    "title": "Fondazione di Roma",
+    "description": "Romolo fonda Roma sul Palatino, secondo la tradizione nel 753 a.C. La città crescerà per diventare la capitale di un impero mondiale.",
+    "lat": 41.9028,
+    "lon": 12.4964,
+    "event_type": "founding",
+    "entity_id": "romano",
+    "emoji": "🏛️"
+  },
+  {
+    "year": -776,
+    "title": "Primi Giochi Olimpici",
+    "description": "Si svolgono i primi Giochi Olimpici ad Olimpia, in Grecia, istituendo una competizione panellenica che unisce le polis greche ogni quattro anni.",
+    "lat": 37.6385,
+    "lon": 21.6300,
+    "event_type": "other",
+    "entity_id": "grecia-antica",
+    "emoji": "🏅"
+  },
+  {
+    "year": -550,
+    "title": "Fondazione dell'Impero Achemenide",
+    "description": "Ciro il Grande di Persia sconfigge i Medi e fonda l'Impero Achemenide, che diventerà il più esteso del mondo antico fino ad Alessandro.",
+    "lat": 30.2760,
+    "lon": 53.0200,
+    "event_type": "empire",
+    "entity_id": "persia-achemenide",
+    "emoji": "🦅"
+  },
+  {
+    "year": -539,
+    "title": "Caduta di Babilonia — Ciro il Grande",
+    "description": "Ciro il Grande conquista Babilonia senza combattere, liberando i popoli deportati inclusi gli Ebrei: nasce il concetto di diritti umani nel Cilindro di Ciro.",
+    "lat": 32.5420,
+    "lon": 44.4210,
+    "event_type": "conquest",
+    "entity_id": "persia-achemenide",
+    "emoji": "🏺"
+  },
+  {
+    "year": -508,
+    "title": "Nascita della Democrazia Ateniese",
+    "description": "Clistene introduce le riforme democratiche ad Atene, ponendo le basi della prima democrazia della storia con l'isocrazia e la boulé.",
+    "lat": 37.9755,
+    "lon": 23.7348,
+    "event_type": "founding",
+    "entity_id": "atene",
+    "emoji": "🏺"
+  },
+  {
+    "year": -490,
+    "title": "Battaglia di Maratona",
+    "description": "I Greci guidati da Milziade sconfiggono l'esercito persiano a Maratona, fermando la prima invasione di Dario I della Grecia.",
+    "lat": 38.1526,
+    "lon": 23.9792,
+    "event_type": "battle",
+    "entity_id": "atene",
+    "emoji": "🛡️"
+  },
+  {
+    "year": -480,
+    "title": "Battaglia delle Termopili",
+    "description": "Leonida e 300 Spartani resistono per tre giorni all'esercito di Serse I alle Termopili, sacrificandosi per permettere la ritirata greca.",
+    "lat": 38.7947,
+    "lon": 22.5391,
+    "event_type": "battle",
+    "entity_id": "sparta",
+    "emoji": "⚔️"
+  },
+  {
+    "year": -447,
+    "title": "Costruzione del Partenone",
+    "description": "Pericle commissiona la costruzione del Partenone sull'Acropoli di Atene, dedicato ad Atena Parthenos. Simbolo dell'età classica greca.",
+    "lat": 37.9715,
+    "lon": 23.7267,
+    "event_type": "wonder",
+    "entity_id": "atene",
+    "emoji": "🏛️"
+  },
+  {
+    "year": -334,
+    "title": "Alessandro Magno varca l'Ellesponto",
+    "description": "Alessandro Magno inizia la sua campagna di conquista dell'Asia, attraversando l'Ellesponto con 37.000 uomini verso la Persia.",
+    "lat": 40.1553,
+    "lon": 26.4106,
+    "event_type": "conquest",
+    "entity_id": "macedone",
+    "emoji": "🗺️"
+  },
+  {
+    "year": -331,
+    "title": "Fondazione di Alessandria d'Egitto",
+    "description": "Alessandro Magno fonda Alessandria sul delta del Nilo. Diventerà la capitale intellettuale del mondo ellenistico con la Grande Biblioteca.",
+    "lat": 31.2001,
+    "lon": 29.9187,
+    "event_type": "founding",
+    "entity_id": "macedone",
+    "emoji": "📚"
+  },
+  {
+    "year": -323,
+    "title": "Morte di Alessandro Magno",
+    "description": "Alessandro muore a Babilonia a soli 32 anni. Il suo immenso impero si frantuma tra i Diadochi, dando origine all'età ellenistica.",
+    "lat": 32.5420,
+    "lon": 44.4210,
+    "event_type": "collapse",
+    "entity_id": "macedone",
+    "emoji": "🌙"
+  },
+  {
+    "year": -264,
+    "title": "Prima Guerra Punica",
+    "description": "Roma e Cartagine si scontrano per il controllo della Sicilia nella Prima Guerra Punica: segna l'inizio dell'espansione romana fuori dall'Italia.",
+    "lat": 37.5999,
+    "lon": 14.0154,
+    "event_type": "battle",
+    "entity_id": "romano",
+    "emoji": "⛵"
+  },
+  {
+    "year": -221,
+    "title": "Unificazione della Cina — Qin Shi Huang",
+    "description": "Ying Zheng, primo imperatore della Cina, unifica i Regni Combattenti sotto la dinastia Qin, standardizzando scrittura, monete e misure.",
+    "lat": 34.3416,
+    "lon": 108.9398,
+    "event_type": "empire",
+    "entity_id": "cina-qin",
+    "emoji": "🐉"
+  },
+  {
+    "year": -218,
+    "title": "Annibale attraversa le Alpi",
+    "description": "Il generale cartaginese Annibale Barca attraversa le Alpi con elefanti da guerra e 26.000 soldati, portando la guerra in Italia.",
+    "lat": 44.9,
+    "lon": 6.9,
+    "event_type": "battle",
+    "entity_id": "cartagine",
+    "emoji": "🐘"
+  },
+  {
+    "year": -202,
+    "title": "Battaglia di Zama",
+    "description": "Scipione l'Africano sconfigge Annibale a Zama, ponendo fine alla Seconda Guerra Punica e affermando Roma come potenza mediterranea dominante.",
+    "lat": 36.2,
+    "lon": 9.2,
+    "event_type": "battle",
+    "entity_id": "romano",
+    "emoji": "⚔️"
+  },
+  {
+    "year": -206,
+    "title": "Fondazione della Dinastia Han",
+    "description": "Liu Bang fonda la Dinastia Han dopo la caduta dei Qin, inaugurando 400 anni di dominio che plasmano l'identità cinese (gli Han).",
+    "lat": 34.2657,
+    "lon": 108.9541,
+    "event_type": "empire",
+    "entity_id": "cina-han",
+    "emoji": "🏯"
+  },
+  {
+    "year": -146,
+    "title": "Distruzione di Cartagine",
+    "description": "Roma distrugge completamente Cartagine al termine della Terza Guerra Punica: 50.000 sopravvissuti schiavizzati. L'Africa diventa provincia romana.",
+    "lat": 36.8529,
+    "lon": 10.3233,
+    "event_type": "collapse",
+    "entity_id": "cartagine",
+    "emoji": "🔥"
+  },
+  {
+    "year": -100,
+    "title": "Inizio della Via della Seta",
+    "description": "L'imperatore Han Wu apre le rotte commerciali verso l'Asia Centrale e il Mediterraneo, fondando la Via della Seta che connette Cina, India e Roma.",
+    "lat": 39.9042,
+    "lon": 116.4074,
+    "event_type": "discovery",
+    "entity_id": "cina-han",
+    "emoji": "🛣️"
+  },
+  {
+    "year": -44,
+    "title": "Assassinio di Giulio Cesare",
+    "description": "Giulio Cesare viene pugnalato 23 volte nel Teatro di Pompeo alle Idi di Marzo, aprendo l'era delle guerre civili che porterà all'Impero.",
+    "lat": 41.8986,
+    "lon": 12.4769,
+    "event_type": "collapse",
+    "entity_id": "romano",
+    "emoji": "🗡️"
+  },
+  {
+    "year": -31,
+    "title": "Battaglia di Azio",
+    "description": "Ottaviano sconfigge la flotta di Marco Antonio e Cleopatra al Capo Azio. La morte dell'Egitto tolemaico e l'inizio dell'era imperiale romana.",
+    "lat": 38.9442,
+    "lon": 20.7490,
+    "event_type": "battle",
+    "entity_id": "romano",
+    "emoji": "⚓"
+  },
+  {
+    "year": -27,
+    "title": "Augusto — Fondazione dell'Impero Romano",
+    "description": "Il Senato conferisce ad Ottaviano il titolo di Augustus, fondando de facto l'Impero Romano. Inizia la Pax Romana di due secoli.",
+    "lat": 41.9028,
+    "lon": 12.4964,
+    "event_type": "empire",
+    "entity_id": "romano",
+    "emoji": "🏛️"
+  },
+  {
+    "year": 30,
+    "title": "Crocifissione di Gesù a Gerusalemme",
+    "description": "Gesù di Nazareth viene crocifisso a Gerusalemme sotto Ponzio Pilato. L'evento fondante del Cristianesimo, religione destinata a cambiare il mondo.",
+    "lat": 31.7683,
+    "lon": 35.2137,
+    "event_type": "other",
+    "entity_id": "romano",
+    "emoji": "✝️"
+  },
+  {
+    "year": 79,
+    "title": "Eruzione del Vesuvio — Distruzione di Pompei",
+    "description": "Il Vesuvio erutta il 24 agosto del 79 d.C., seppellendo Pompei, Ercolano e Stabia sotto ceneri e lapilli in poche ore.",
+    "lat": 40.7462,
+    "lon": 14.4989,
+    "event_type": "collapse",
+    "entity_id": "romano",
+    "emoji": "🌋"
+  },
+  {
+    "year": 105,
+    "title": "Invenzione della Carta in Cina",
+    "description": "Cai Lun, funzionario della corte Han, perfeziona il processo di fabbricazione della carta, rivoluzionando la conservazione e diffusione della conoscenza.",
+    "lat": 34.2657,
+    "lon": 108.9541,
+    "event_type": "discovery",
+    "entity_id": "cina-han",
+    "emoji": "📄"
+  },
+  {
+    "year": 117,
+    "title": "Apice dell'Impero Romano sotto Traiano",
+    "description": "Sotto Traiano l'Impero Romano raggiunge la massima estensione: 5 milioni di km², dalla Scozia alla Mesopotamia, dal Reno al Sahara.",
+    "lat": 41.9028,
+    "lon": 12.4964,
+    "event_type": "empire",
+    "entity_id": "romano",
+    "emoji": "🦅"
+  },
+  {
+    "year": 313,
+    "title": "Editto di Milano",
+    "description": "Costantino e Licinio emanano l'Editto di Milano, che garantisce libertà religiosa nell'Impero Romano e di fatto legalizza il Cristianesimo.",
+    "lat": 45.4654,
+    "lon": 9.1859,
+    "event_type": "other",
+    "entity_id": "romano",
+    "emoji": "✝️"
+  },
+  {
+    "year": 330,
+    "title": "Fondazione di Costantinopoli",
+    "description": "Costantino I inaugura la nuova capitale dell'Impero Romano a Bisanzio, ribattezzata Costantinopoli. Sarà la capitale del mondo cristiano per mille anni.",
+    "lat": 41.0082,
+    "lon": 28.9784,
+    "event_type": "founding",
+    "entity_id": "bisanzio",
+    "emoji": "🌙"
+  },
+  {
+    "year": 410,
+    "title": "Sacco di Roma da parte dei Visigoti",
+    "description": "I Visigoti di Alarico saccheggiano Roma per tre giorni: il primo sacco della città in 800 anni, shock psicologico per il mondo romano.",
+    "lat": 41.9028,
+    "lon": 12.4964,
+    "event_type": "battle",
+    "entity_id": "romano",
+    "emoji": "🔥"
+  },
+  {
+    "year": 476,
+    "title": "Caduta dell'Impero Romano d'Occidente",
+    "description": "Odoacre depone Romolo Augustolo, ultimo imperatore d'Occidente. Fine convenzionale dell'antichità e inizio del Medioevo in Europa.",
+    "lat": 45.4654,
+    "lon": 9.1859,
+    "event_type": "collapse",
+    "entity_id": "romano",
+    "emoji": "💀"
+  },
+  {
+    "year": 622,
+    "title": "Egira di Maometto — Nascita dell'Islam",
+    "description": "Maometto emigra da La Mecca a Medina (Egira): l'anno 1 del calendario islamico. Inizia la rapida diffusione dell'Islam che cambierà il mondo.",
+    "lat": 24.4672,
+    "lon": 39.6112,
+    "event_type": "founding",
+    "entity_id": "islam",
+    "emoji": "☪️"
+  },
+  {
+    "year": 632,
+    "title": "Morte di Maometto e Inizio delle Conquiste Arabe",
+    "description": "Alla morte di Maometto, il Califfato arabo inizia le fulminee conquiste: Persia, Siria, Egitto e Nord Africa cadono in pochi decenni.",
+    "lat": 24.4672,
+    "lon": 39.6112,
+    "event_type": "empire",
+    "entity_id": "califfato-arabo",
+    "emoji": "🌙"
+  },
+  {
+    "year": 711,
+    "title": "Conquista Araba della Spagna",
+    "description": "Tariq ibn Ziyad attraversa lo stretto di Gibilterra con 7.000 guerrieri e sconfigge il re visigoto Roderico, aprendo la conquista della penisola iberica.",
+    "lat": 36.1408,
+    "lon": -5.3535,
+    "event_type": "conquest",
+    "entity_id": "califfato-arabo",
+    "emoji": "⚔️"
+  },
+  {
+    "year": 732,
+    "title": "Battaglia di Poitiers",
+    "description": "Carlo Martello ferma l'avanzata araba in Europa sconfiggendo l'esercito di Abd al-Rahman I tra Tours e Poitiers, salvando l'Europa carolingia.",
+    "lat": 46.5800,
+    "lon": 0.3400,
+    "event_type": "battle",
+    "entity_id": "franci",
+    "emoji": "🛡️"
+  },
+  {
+    "year": 793,
+    "title": "Razzia Vichinga di Lindisfarne",
+    "description": "I Vichinghi norvegesi attaccano il monastero di Lindisfarne in Northumbria: il primo raid documentato segna l'inizio dell'era vichinga.",
+    "lat": 55.6756,
+    "lon": -1.7998,
+    "event_type": "battle",
+    "entity_id": "vichinghi",
+    "emoji": "⚓"
+  },
+  {
+    "year": 800,
+    "title": "Incoronazione di Carlo Magno",
+    "description": "Papa Leone III incorona Carlo Magno imperatore dei Romani nella basilica di San Pietro a Roma la notte di Natale dell'800.",
+    "lat": 41.9022,
+    "lon": 12.4539,
+    "event_type": "empire",
+    "entity_id": "carolingi",
+    "emoji": "👑"
+  },
+  {
+    "year": 868,
+    "title": "Primo Libro Stampato (Cina)",
+    "description": "Viene stampato il Sutra del Diamante, il più antico libro stampato a blocchi di legno datato con precisione (868 d.C.), trovato a Dunhuang.",
+    "lat": 40.1440,
+    "lon": 94.6617,
+    "event_type": "discovery",
+    "entity_id": "cina-tang",
+    "emoji": "📖"
+  },
+  {
+    "year": 960,
+    "title": "Fondazione della Dinastia Song in Cina",
+    "description": "Zhao Kuangyin fonda la Dinastia Song, inaugurando un'era di straordinario sviluppo economico, tecnologico e culturale nella Cina medievale.",
+    "lat": 34.7978,
+    "lon": 114.3074,
+    "event_type": "founding",
+    "entity_id": "cina-song",
+    "emoji": "🎋"
+  },
+  {
+    "year": 1000,
+    "title": "Leif Eriksson raggiunge il Nord America",
+    "description": "Il vichingo Leif Eriksson approda a Vinland (odierno Terranova, Canada), primo europeo certo a raggiungere il continente americano.",
+    "lat": 51.6,
+    "lon": -55.5,
+    "event_type": "discovery",
+    "entity_id": "vichinghi",
+    "emoji": "⛵"
+  },
+  {
+    "year": 1054,
+    "title": "Grande Scisma della Chiesa",
+    "description": "La rottura definitiva tra la Chiesa Cattolica romana e la Chiesa Ortodossa orientale divide il Cristianesimo in due rami che perdurano fino ad oggi.",
+    "lat": 41.0082,
+    "lon": 28.9784,
+    "event_type": "other",
+    "entity_id": "bisanzio",
+    "emoji": "✝️"
+  },
+  {
+    "year": 1066,
+    "title": "Battaglia di Hastings — Conquista Normanna d'Inghilterra",
+    "description": "Guglielmo il Conquistatore sconfigge il re Harold II ad Hastings e conquista l'Inghilterra, trasformando la lingua e la cultura inglese.",
+    "lat": 50.9097,
+    "lon": 0.4871,
+    "event_type": "battle",
+    "entity_id": "normanni",
+    "emoji": "🏹"
+  },
+  {
+    "year": 1099,
+    "title": "Prima Crociata — Conquista di Gerusalemme",
+    "description": "I crociati conquistano Gerusalemme il 15 luglio 1099 dopo un assedio di 40 giorni, fondando il Regno di Gerusalemme.",
+    "lat": 31.7683,
+    "lon": 35.2137,
+    "event_type": "conquest",
+    "entity_id": "crociate",
+    "emoji": "✝️"
+  },
+  {
+    "year": 1100,
+    "title": "Apice del Grande Zimbabwe",
+    "description": "Il Grande Zimbabwe raggiunge il suo apice come capitale del regno Shona: città di pietra di 18.000 abitanti, centro del commercio dell'oro africano.",
+    "lat": -20.2671,
+    "lon": 30.9334,
+    "event_type": "empire",
+    "entity_id": "zimbabwe",
+    "emoji": "🏯"
+  },
+  {
+    "year": 1187,
+    "title": "Saladino Riconquista Gerusalemme",
+    "description": "Saladino, sultano di Egitto e Siria, sconfigge i Crociati ad Hattin e riconquista Gerusalemme, segnando la fine del Regno Latino.",
+    "lat": 31.7683,
+    "lon": 35.2137,
+    "event_type": "conquest",
+    "entity_id": "ayyubidi",
+    "emoji": "⚔️"
+  },
+  {
+    "year": 1206,
+    "title": "Fondazione dell'Impero Mongolo",
+    "description": "Temujin viene proclamato Gengis Khan nel kurultai delle steppe mongole, unificando le tribù. Inizia la conquista più rapida della storia.",
+    "lat": 47.9065,
+    "lon": 106.9055,
+    "event_type": "empire",
+    "entity_id": "mongoli",
+    "emoji": "🏹"
+  },
+  {
+    "year": 1215,
+    "title": "Magna Carta",
+    "description": "Il re Giovanni Senza Terra firma la Magna Carta a Runnymede, limitando il potere reale e ponendo le basi del costituzionalismo occidentale.",
+    "lat": 51.4400,
+    "lon": -0.5600,
+    "event_type": "other",
+    "entity_id": "inghilterra-medievale",
+    "emoji": "📜"
+  },
+  {
+    "year": 1241,
+    "title": "Invasione Mongola dell'Europa",
+    "description": "I Mongoli di Batu Khan e Subutai devastano Polonia, Ungheria e Moravia. La vittoria di Legnica e Mohi apre l'Europa centrale ai cavalieri della steppa.",
+    "lat": 51.2099,
+    "lon": 16.1619,
+    "event_type": "battle",
+    "entity_id": "mongoli",
+    "emoji": "🐎"
+  },
+  {
+    "year": 1250,
+    "title": "Apice dell'Impero del Mali",
+    "description": "L'Impero del Mali sotto i Keita raggiunge il suo apice, controllando le rotte dell'oro e del sale nel Sahara occidentale: la potenza più ricca del mondo.",
+    "lat": 12.6392,
+    "lon": -8.0029,
+    "event_type": "empire",
+    "entity_id": "mali",
+    "emoji": "🌍"
+  },
+  {
+    "year": 1260,
+    "title": "Battaglia di Ain Jalut — Prima Sconfitta dei Mongoli",
+    "description": "I Mamelucchi egiziani sconfiggono l'esercito mongolo ad Ain Jalut in Palestina: la prima grande sconfitta mongola, che ferma la loro avanzata nel mondo islamico.",
+    "lat": 32.5833,
+    "lon": 35.3333,
+    "event_type": "battle",
+    "entity_id": "mamelucchi",
+    "emoji": "⚔️"
+  },
+  {
+    "year": 1279,
+    "title": "Kublai Khan fonda la Dinastia Yuan",
+    "description": "Kublai Khan completa la conquista della Cina Song e fonda la Dinastia Yuan, unendo per la prima volta tutta la Cina sotto dominio mongolo.",
+    "lat": 39.9042,
+    "lon": 116.4074,
+    "event_type": "empire",
+    "entity_id": "mongoli",
+    "emoji": "🐉"
+  },
+  {
+    "year": 1325,
+    "title": "Fondazione di Tenochtitlan",
+    "description": "Gli Aztechi fondano Tenochtitlan su un'isola nel Lago Texcoco, secondo la profezia dell'aquila sul cactus con il serpente. Oggi è Città del Messico.",
+    "lat": 19.4326,
+    "lon": -99.1332,
+    "event_type": "founding",
+    "entity_id": "aztechi",
+    "emoji": "🦅"
+  },
+  {
+    "year": 1337,
+    "title": "Mansa Musa — Pellegrinaggio alla Mecca",
+    "description": "Mansa Musa, imperatore del Mali, compie il suo leggendario pellegrinaggio alla Mecca con 60.000 uomini e 12 tonnellate d'oro, stupendo il mondo islamico.",
+    "lat": 21.3891,
+    "lon": 39.8579,
+    "event_type": "other",
+    "entity_id": "mali",
+    "emoji": "🌍"
+  },
+  {
+    "year": 1347,
+    "title": "Peste Nera in Europa",
+    "description": "La Peste Nera arriva in Sicilia nel 1347. Nei cinque anni successivi uccide il 30-60% della popolazione europea: la peggiore pandemia della storia.",
+    "lat": 38.1157,
+    "lon": 13.3615,
+    "event_type": "collapse",
+    "entity_id": "europa-medievale",
+    "emoji": "💀"
+  },
+  {
+    "year": 1368,
+    "title": "Fondazione della Dinastia Ming",
+    "description": "Zhu Yuanzhang caccia i Mongoli e fonda la Dinastia Ming, rinascita della civiltà cinese che costruirà la Grande Muraglia nella sua forma attuale.",
+    "lat": 32.0603,
+    "lon": 118.7969,
+    "event_type": "empire",
+    "entity_id": "cina-ming",
+    "emoji": "🏯"
+  },
+  {
+    "year": 1438,
+    "title": "Fondazione dell'Impero Inca",
+    "description": "Pachacuti trasforma il piccolo regno di Cusco nell'Impero Inca (Tawantinsuyu), che si estenderà lungo 4.000 km delle Ande, il più grande impero americano.",
+    "lat": -13.5319,
+    "lon": -71.9675,
+    "event_type": "empire",
+    "entity_id": "inca",
+    "emoji": "🦙"
+  },
+  {
+    "year": 1450,
+    "title": "Costruzione di Machu Picchu",
+    "description": "L'imperatore inca Pachacuti fa costruire Machu Picchu a 2.430 m di quota nelle Ande peruviane: città sacra e capolavoro di architettura precolombiana.",
+    "lat": -13.1631,
+    "lon": -72.5450,
+    "event_type": "wonder",
+    "entity_id": "inca",
+    "emoji": "🦙"
+  },
+  {
+    "year": 1453,
+    "title": "Caduta di Costantinopoli",
+    "description": "Il sultano ottomano Maometto II conquista Costantinopoli il 29 maggio 1453 dopo 53 giorni d'assedio, ponendo fine all'Impero Bizantino dopo 1.000 anni.",
+    "lat": 41.0082,
+    "lon": 28.9784,
+    "event_type": "collapse",
+    "entity_id": "bisanzio",
+    "emoji": "☪️"
+  },
+  {
+    "year": 1455,
+    "title": "Bibbia di Gutenberg — Stampa a Caratteri Mobili",
+    "description": "Johannes Gutenberg stampa la sua Bibbia a Magonza con caratteri mobili in metallo, rivoluzionando la diffusione della conoscenza e aprendo l'era moderna.",
+    "lat": 49.9929,
+    "lon": 8.2473,
+    "event_type": "discovery",
+    "entity_id": "europa-moderna",
+    "emoji": "📖"
+  },
+  {
+    "year": 1492,
+    "title": "Cristoforo Colombo Raggiunge le Americhe",
+    "description": "Il 12 ottobre 1492 Colombo approda alle Bahamas a bordo della Santa María. L'«incontro» tra Vecchio e Nuovo Mondo cambia la storia del genere umano.",
+    "lat": 24.0,
+    "lon": -76.0,
+    "event_type": "discovery",
+    "entity_id": "spagna-moderna",
+    "emoji": "⛵"
+  },
+  {
+    "year": 1497,
+    "title": "Vasco da Gama — Rotta per l'India",
+    "description": "Il navigatore portoghese Vasco da Gama doppia il Capo di Buona Speranza e raggiunge Calicut in India nel 1498, aprendo la rotta marittima per l'Oriente.",
+    "lat": -34.3568,
+    "lon": 18.4740,
+    "event_type": "discovery",
+    "entity_id": "portogallo-moderno",
+    "emoji": "⚓"
+  },
+  {
+    "year": 1519,
+    "title": "Conquista Azteca — Cortés arriva in Messico",
+    "description": "Hernán Cortés sbarca sulle coste messicane con 508 soldati. In due anni abbatterà l'Impero Azteco, aprendo la conquista spagnola del Nuovo Mondo.",
+    "lat": 19.4326,
+    "lon": -99.1332,
+    "event_type": "conquest",
+    "entity_id": "aztechi",
+    "emoji": "⚔️"
+  },
+  {
+    "year": 1519,
+    "title": "Magellano — Prima Circumnavigazione della Terra",
+    "description": "Ferdinando Magellano salpa da Siviglia. La sua spedizione (completata da El Cano nel 1522) compie la prima circumnavigazione del globo, provando la sua sfericità.",
+    "lat": 37.3886,
+    "lon": -5.9823,
+    "event_type": "discovery",
+    "entity_id": "spagna-moderna",
+    "emoji": "🌍"
+  },
+  {
+    "year": 1521,
+    "title": "Caduta di Tenochtitlan",
+    "description": "Dopo un assedio di 75 giorni, Hernán Cortés conquista Tenochtitlan. La capitale azteca viene rasa al suolo e sostituita da Città del Messico.",
+    "lat": 19.4326,
+    "lon": -99.1332,
+    "event_type": "collapse",
+    "entity_id": "aztechi",
+    "emoji": "💥"
+  },
+  {
+    "year": 1543,
+    "title": "Copernico — Sistema Eliocentrico",
+    "description": "Nicolò Copernico pubblica il «De Revolutionibus» sul letto di morte, ponendo il Sole al centro dell'universo e lanciando la Rivoluzione Scientifica.",
+    "lat": 52.2297,
+    "lon": 21.0122,
+    "event_type": "discovery",
+    "entity_id": "europa-moderna",
+    "emoji": "🌌"
+  },
+  {
+    "year": 1571,
+    "title": "Battaglia di Lepanto",
+    "description": "La Lega Santa cristiana sconfigge la flotta ottomana a Lepanto: la più grande battaglia navale del XVI secolo ferma l'espansione ottomana nel Mediterraneo.",
+    "lat": 38.4056,
+    "lon": 21.3319,
+    "event_type": "battle",
+    "entity_id": "ottomani",
+    "emoji": "⚓"
+  },
+  {
+    "year": 1600,
+    "title": "Fondazione della Compagnia delle Indie Orientali",
+    "description": "L'Inghilterra fonda la East India Company a Londra, primo esempio di società per azioni multinazionale che dominò il commercio asiatico per 250 anni.",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "event_type": "empire",
+    "entity_id": "inghilterra-moderna",
+    "emoji": "🌏"
+  },
+  {
+    "year": 1687,
+    "title": "Isaac Newton — Principia Mathematica",
+    "description": "Newton pubblica i Principia Mathematica, definendo le leggi del moto e della gravitazione universale: il fondamento della fisica classica per 200 anni.",
+    "lat": 52.2053,
+    "lon": 0.1218,
+    "event_type": "discovery",
+    "entity_id": "inghilterra-moderna",
+    "emoji": "🍎"
+  },
+  {
+    "year": 1776,
+    "title": "Dichiarazione di Indipendenza degli USA",
+    "description": "Le 13 colonie americane dichiarano l'indipendenza dalla Gran Bretagna il 4 luglio 1776, fondando gli Stati Uniti d'America e aprendo l'era delle rivoluzioni.",
+    "lat": 39.9495,
+    "lon": -75.1503,
+    "event_type": "founding",
+    "entity_id": "usa",
+    "emoji": "🗽"
+  },
+  {
+    "year": 1789,
+    "title": "Rivoluzione Francese — Presa della Bastiglia",
+    "description": "Il 14 luglio 1789 il popolo parigino prende d'assalto la Bastiglia. La Rivoluzione Francese scuote l'ordine monarchico europeo e proclama i diritti dell'uomo.",
+    "lat": 48.8534,
+    "lon": 2.3488,
+    "event_type": "founding",
+    "entity_id": "francia-moderna",
+    "emoji": "🗽"
+  },
+  {
+    "year": 1804,
+    "title": "Napoleone si Incorona Imperatore",
+    "description": "Napoleone Bonaparte si incorona imperatore dei Francesi a Notre-Dame di Parigi, incoronando sé stesso alla presenza di Papa Pio VII.",
+    "lat": 48.8530,
+    "lon": 2.3499,
+    "event_type": "empire",
+    "entity_id": "napoleone",
+    "emoji": "👑"
+  },
+  {
+    "year": 1815,
+    "title": "Battaglia di Waterloo",
+    "description": "La coalizione europea sconfigge Napoleone definitivamente a Waterloo, ponendo fine all'Impero napoleonico e ridisegnando la carta politica europea.",
+    "lat": 50.6800,
+    "lon": 4.4120,
+    "event_type": "battle",
+    "entity_id": "napoleone",
+    "emoji": "⚔️"
+  },
+  {
+    "year": 1869,
+    "title": "Apertura del Canale di Suez",
+    "description": "Il Canale di Suez viene inaugurato il 17 novembre 1869, collegando il Mediterraneo al Mar Rosso e dimezzando il percorso navale tra Europa e Asia.",
+    "lat": 30.5234,
+    "lon": 32.3523,
+    "event_type": "wonder",
+    "entity_id": "egitto-moderno",
+    "emoji": "⚓"
+  },
+  {
+    "year": 1905,
+    "title": "Einstein — Teoria della Relatività Speciale",
+    "description": "Albert Einstein pubblica la teoria della relatività speciale, rivoluzionando la comprensione di spazio, tempo e energia con la celebre formula E=mc².",
+    "lat": 47.3769,
+    "lon": 8.5417,
+    "event_type": "discovery",
+    "entity_id": "europa-moderna",
+    "emoji": "⚡"
+  },
+  {
+    "year": 1945,
+    "title": "Fine della Seconda Guerra Mondiale",
+    "description": "La resa della Germania (8 maggio) e del Giappone (2 settembre) pone fine alla guerra più devastante della storia: 70-85 milioni di morti.",
+    "lat": 48.8566,
+    "lon": 2.3522,
+    "event_type": "collapse",
+    "entity_id": "europa-moderna",
+    "emoji": "🕊️"
+  },
+  {
+    "year": 1969,
+    "title": "Allunaggio — Apollo 11",
+    "description": "Neil Armstrong e Buzz Aldrin allunano sul Mare della Tranquillità il 20 luglio 1969: il primo essere umano cammina sulla Luna.",
+    "lat": 28.5721,
+    "lon": -80.6480,
+    "event_type": "discovery",
+    "entity_id": "usa",
+    "emoji": "🌕"
+  },
+  {
+    "year": 1989,
+    "title": "Caduta del Muro di Berlino",
+    "description": "Il 9 novembre 1989 il Muro di Berlino viene abbattuto, simbolizzando il crollo del comunismo europeo e la fine della Guerra Fredda.",
+    "lat": 52.5163,
+    "lon": 13.3777,
+    "event_type": "collapse",
+    "entity_id": "europa-moderna",
+    "emoji": "🕊️"
+  },
+  {
+    "year": 1991,
+    "title": "Dissoluzione dell'Unione Sovietica",
+    "description": "Il 26 dicembre 1991 l'URSS cessa ufficialmente di esistere, dividendosi in 15 stati indipendenti e chiudendo l'era della Guerra Fredda bipolare.",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "event_type": "collapse",
+    "entity_id": "urss",
+    "emoji": "🚩"
+  },
+  {
+    "year": 1991,
+    "title": "Il World Wide Web diventa pubblico",
+    "description": "Al CERN di Ginevra, Tim Berners-Lee rende pubblico il World Wide Web, ponendo le basi per la trasformazione digitale globale dei decenni successivi.",
+    "lat": 46.2044,
+    "lon": 6.1432,
+    "event_type": "discovery",
+    "entity_id": "cern",
+    "emoji": "🌐"
+  },
+  {
+    "year": 1994,
+    "title": "Fine dell'apartheid: Mandela presidente",
+    "description": "Le prime elezioni multirazziali in Sudafrica eleggono Nelson Mandela presidente, chiudendo formalmente il regime di segregazione razziale dell'apartheid.",
+    "lat": -25.7479,
+    "lon": 28.2293,
+    "event_type": "collapse",
+    "entity_id": "sudafrica",
+    "emoji": "🗳️"
+  },
+  {
+    "year": 2001,
+    "title": "Attacchi dell'11 settembre",
+    "description": "Gli attentati alle Torri Gemelle di New York ridisegnano la politica di sicurezza globale e aprono la stagione delle guerre in Afghanistan e Iraq.",
+    "lat": 40.7128,
+    "lon": -74.006,
+    "event_type": "battle",
+    "entity_id": "usa",
+    "emoji": "🏢"
+  },
+  {
+    "year": 2007,
+    "title": "Lancio dell'iPhone",
+    "description": "Apple presenta l'iPhone, accelerando la diffusione globale dello smartphone e trasformando comunicazione, media e vita quotidiana nel decennio successivo.",
+    "lat": 37.323,
+    "lon": -122.0322,
+    "event_type": "discovery",
+    "entity_id": "usa",
+    "emoji": "📱"
+  },
+  {
+    "year": 2011,
+    "title": "Primavera Araba",
+    "description": "Le proteste nate in Tunisia si diffondono in tutto il mondo arabo, rovesciando governi di lunga data in Tunisia, Egitto e Libia e innescando anni di instabilità regionale.",
+    "lat": 36.8065,
+    "lon": 10.1815,
+    "event_type": "collapse",
+    "entity_id": "tunisia",
+    "emoji": "✊"
+  },
+  {
+    "year": 2020,
+    "title": "Pandemia di COVID-19",
+    "description": "Il virus SARS-CoV-2, identificato a Wuhan a fine 2019, si diffonde a livello globale nel 2020: la più grande pandemia dai tempi dell'influenza spagnola, con lockdown su scala mondiale.",
+    "lat": 30.5928,
+    "lon": 114.3055,
+    "event_type": "other",
+    "entity_id": "cina-moderna",
+    "emoji": "🦠"
+  },
+  {
+    "year": 2022,
+    "title": "Invasione russa dell'Ucraina",
+    "description": "La Russia lancia un'invasione su larga scala dell'Ucraina, il più grande conflitto convenzionale in Europa dalla Seconda Guerra Mondiale.",
+    "lat": 50.4501,
+    "lon": 30.5234,
+    "event_type": "battle",
+    "entity_id": "ucraina",
+    "emoji": "💥"
+  },
+  {
+    "year": 2022,
+    "title": "ChatGPT e il boom dell'IA generativa",
+    "description": "Il rilascio pubblico di ChatGPT porta l'intelligenza artificiale generativa all'attenzione di massa, avviando una corsa globale agli investimenti e alle applicazioni dell'IA.",
+    "lat": 37.7749,
+    "lon": -122.4194,
+    "event_type": "discovery",
+    "entity_id": "usa",
+    "emoji": "🤖"
+  }
+]

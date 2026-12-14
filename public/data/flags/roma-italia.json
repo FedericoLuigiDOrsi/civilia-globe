@@ -1,0 +1,69 @@
+[
+  {
+    "id": "roma-antica",
+    "label": "Roma Antica",
+    "yearRange": [-753, 476],
+    "symbol": "Signum con Aquila legionaria e SPQR",
+    "description": "Signum romano stilizzato: aquila legionaria dorata su asta d'argento con dischi decorativi, drappo vexillum in porpora imperiale e targa SPQR in oro su fondo rosso — assemblaggio simbolico plausibile, non riproduzione di un reperto specifico.",
+    "colors": ["#D4AF37", "#8B0000", "#C0C0C0", "#6A0DAD"],
+    "svg": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\">\n  <circle cx=\"32\" cy=\"32\" r=\"30\" fill=\"#8B0000\" stroke=\"#D4AF37\" stroke-width=\"2\"/>\n\n  <rect x=\"30.5\" y=\"26\" width=\"3\" height=\"34\" fill=\"#C0C0C0\"/>\n  <polygon points=\"30,60 34,60 32,64\" fill=\"#C0C0C0\"/>\n\n  <rect x=\"16\" y=\"30\" width=\"32\" height=\"3\" fill=\"#C0C0C0\"/>\n\n  <polygon points=\"48,31 58,31 58,44 53,47 48,44\" fill=\"#6A0DAD\"/>\n  <rect x=\"49\" y=\"45\" width=\"2\" height=\"3\" fill=\"#D4AF37\"/>\n  <rect x=\"52\" y=\"45\" width=\"2\" height=\"3\" fill=\"#D4AF37\"/>\n  <rect x=\"55\" y=\"45\" width=\"2\" height=\"3\" fill=\"#D4AF37\"/>\n\n  <circle cx=\"32\" cy=\"40\" r=\"3.5\" fill=\"#D4AF37\" stroke=\"#C0C0C0\" stroke-width=\"1\"/>\n  <circle cx=\"32\" cy=\"47\" r=\"3.5\" fill=\"#D4AF37\" stroke=\"#C0C0C0\" stroke-width=\"1\"/>\n\n  <rect x=\"18\" y=\"52\" width=\"28\" height=\"10\" rx=\"1\" fill=\"#D4AF37\" stroke=\"#8B0000\" stroke-width=\"1.5\"/>\n  <text x=\"32\" y=\"59.5\" font-family=\"Georgia, 'Times New Roman', serif\" font-size=\"7\" font-weight=\"bold\" fill=\"#8B0000\" text-anchor=\"middle\">SPQR</text>\n\n  <polygon points=\"32,8 29,13 20,10 14,16 22,20 16,26 26,24 24,30 32,26 40,30 38,24 48,26 42,20 50,16 44,10 35,13\" fill=\"#D4AF37\" stroke=\"#8B0000\" stroke-width=\"0.5\"/>\n  <polygon points=\"32,6 34,9 30,9\" fill=\"#8B0000\"/>\n</svg>",
+    "confidence": "ricostruito",
+    "sources": [
+      "https://it.wikipedia.org/wiki/Aquila_legionaria",
+      "https://en.wikipedia.org/wiki/Aquila_(Roman)",
+      "https://it.wikipedia.org/wiki/SPQR",
+      "NOTA: https://it.wikipedia.org/wiki/Aquila_(vessillo_militare) restituisce 404 — la voce italiana corretta è 'Aquila_legionaria'"
+    ]
+  },
+  {
+    "id": "roma-medievale",
+    "label": "Italia Medievale",
+    "yearRange": [477, 1494],
+    "symbol": "Gonfalone S.P.Q.R. del Senato Romano medievale (oro su campo rosso) — affiancato dalla bandiera da guerra dello Stato Pontificio con chiavi decussate",
+    "description": "Due vessilli medievali affiancati su asta comune: a sinistra il gonfalone del Senato Romano con le lettere S.P.Q.R. in oro su campo rosso (Renovatio Senatus, 1143-44); a destra la bandiera da guerra dello Stato Pontificio, rossa con le due chiavi decussate, una d'oro e una d'argento, legate al centro.",
+    "colors": ["#C41E3A", "#FFD700", "#C0C0C0"],
+    "svg": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\">\n  <!-- asta orizzontale con finali -->\n  <rect x=\"4\" y=\"6\" width=\"56\" height=\"3\" rx=\"1.2\" fill=\"#FFD700\"/>\n  <circle cx=\"4.5\" cy=\"7.5\" r=\"2.4\" fill=\"#FFD700\"/>\n  <circle cx=\"59.5\" cy=\"7.5\" r=\"2.4\" fill=\"#FFD700\"/>\n\n  <!-- GONFALONE S.P.Q.R. (sinistra) -->\n  <path d=\"M8,11 L29,11 L29,48 L18.5,40 L8,48 Z\" fill=\"#C41E3A\" stroke=\"#FFD700\" stroke-width=\"1.4\"/>\n  <circle cx=\"12\" cy=\"11\" r=\"1.1\" fill=\"#FFD700\"/>\n  <circle cx=\"18.5\" cy=\"11\" r=\"1.1\" fill=\"#FFD700\"/>\n  <circle cx=\"25\" cy=\"11\" r=\"1.1\" fill=\"#FFD700\"/>\n  <circle cx=\"8\" cy=\"48\" r=\"1.4\" fill=\"#FFD700\"/>\n  <circle cx=\"29\" cy=\"48\" r=\"1.4\" fill=\"#FFD700\"/>\n  <text x=\"18.5\" y=\"27\" text-anchor=\"middle\" font-family=\"Georgia, 'Times New Roman', serif\" font-weight=\"bold\" font-size=\"8\" letter-spacing=\"-0.3\" fill=\"#FFD700\">SPQR</text>\n\n  <!-- BANDIERA DA GUERRA PONTIFICIA (destra) -->\n  <path d=\"M35,11 L56,11 L56,48 L45.5,40 L35,48 Z\" fill=\"#C41E3A\" stroke=\"#FFD700\" stroke-width=\"1.4\"/>\n  <circle cx=\"39\" cy=\"11\" r=\"1.1\" fill=\"#FFD700\"/>\n  <circle cx=\"45.5\" cy=\"11\" r=\"1.1\" fill=\"#FFD700\"/>\n  <circle cx=\"52\" cy=\"11\" r=\"1.1\" fill=\"#FFD700\"/>\n  <circle cx=\"35\" cy=\"48\" r=\"1.4\" fill=\"#FFD700\"/>\n  <circle cx=\"56\" cy=\"48\" r=\"1.4\" fill=\"#FFD700\"/>\n\n  <!-- chiavi decussate -->\n  <g transform=\"translate(45.5,29) rotate(45)\">\n    <rect x=\"-1.3\" y=\"-14\" width=\"2.6\" height=\"14\" fill=\"#FFD700\"/>\n    <rect x=\"-3.3\" y=\"-14\" width=\"2.1\" height=\"2.2\" fill=\"#FFD700\"/>\n    <rect x=\"1.2\" y=\"-14\" width=\"2.1\" height=\"2.2\" fill=\"#FFD700\"/>\n    <circle cx=\"0\" cy=\"0\" r=\"3.1\" fill=\"#FFD700\"/>\n    <circle cx=\"0\" cy=\"0\" r=\"1.3\" fill=\"#C41E3A\"/>\n  </g>\n  <g transform=\"translate(45.5,29) rotate(-45)\">\n    <rect x=\"-1.3\" y=\"-14\" width=\"2.6\" height=\"14\" fill=\"#C0C0C0\"/>\n    <rect x=\"-3.3\" y=\"-14\" width=\"2.1\" height=\"2.2\" fill=\"#C0C0C0\"/>\n    <rect x=\"1.2\" y=\"-14\" width=\"2.1\" height=\"2.2\" fill=\"#C0C0C0\"/>\n    <circle cx=\"0\" cy=\"0\" r=\"3.1\" fill=\"#C0C0C0\"/>\n    <circle cx=\"0\" cy=\"0\" r=\"1.3\" fill=\"#C41E3A\"/>\n  </g>\n  <circle cx=\"45.5\" cy=\"29\" r=\"1.3\" fill=\"#FFD700\" stroke=\"#C41E3A\" stroke-width=\"0.5\"/>\n</svg>",
+    "confidence": "documentato",
+    "sources": [
+      "https://it.wikipedia.org/wiki/Stemma_di_Roma",
+      "https://www.museicapitolini.org/it/infopage/palazzo-senatorio",
+      "https://it.wikipedia.org/wiki/Palazzo_Senatorio",
+      "https://www.vatican.va/news_services/press/documentazione/documents/sp_ss_scv/insigne/bandiera_storia_it.html",
+      "https://numismatica-italiana.lamoneta.it/cat/W-SENRM"
+    ]
+  },
+  {
+    "id": "roma-moderna",
+    "label": "Italia Moderna",
+    "yearRange": [1495, 1945],
+    "symbol": "Tricolore italiano (verde-bianco-rosso) — da Repubblica Cispadana (1797) a bandiera del Regno d'Italia (1861) con stemma sabaudo",
+    "description": "Bandiera tricolore verticale (verde-bianco-rosso) issata su un'asta, con al centro della banda bianca un piccolo scudo sabaudo coronato: sintetizza il percorso dal tricolore del 1797 alla bandiera ufficiale del Regno d'Italia del 1861.",
+    "colors": ["#008C45", "#F4F5F0", "#CD212A", "#333333"],
+    "svg": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\">\n  <circle cx=\"7.5\" cy=\"7\" r=\"2\" fill=\"#333333\"/>\n  <rect x=\"6\" y=\"8\" width=\"3\" height=\"48\" fill=\"#333333\"/>\n  <rect x=\"9\" y=\"12\" width=\"15.333\" height=\"30\" fill=\"#008C45\"/>\n  <rect x=\"24.333\" y=\"12\" width=\"15.333\" height=\"30\" fill=\"#F4F5F0\"/>\n  <rect x=\"39.667\" y=\"12\" width=\"15.333\" height=\"30\" fill=\"#CD212A\"/>\n  <rect x=\"9\" y=\"12\" width=\"46\" height=\"30\" fill=\"none\" stroke=\"#333333\" stroke-width=\"1\"/>\n  <g transform=\"translate(26.5,10)\">\n    <path d=\"M0 4.5 L1.8 0 L4 3.5 L6.5 -1 L9 3.5 L11.2 0 L13 4.5 Z\" fill=\"#333333\"/>\n    <rect x=\"0\" y=\"4.3\" width=\"13\" height=\"1.4\" fill=\"#333333\"/>\n  </g>\n  <g transform=\"translate(27.5,18.5)\">\n    <path d=\"M0 0 H9 V9 C9 14 4.5 17.5 4.5 17.5 C4.5 17.5 0 14 0 9 Z\" fill=\"#CD212A\" stroke=\"#333333\" stroke-width=\"0.8\"/>\n    <rect x=\"3.6\" y=\"1.8\" width=\"1.8\" height=\"13.5\" fill=\"#F4F5F0\"/>\n    <rect x=\"0\" y=\"7.1\" width=\"9\" height=\"1.8\" fill=\"#F4F5F0\"/>\n  </g>\n</svg>",
+    "confidence": "documentato",
+    "sources": [
+      "https://www.musei.re.it/collezioni/museo-del-tricolore/sala-del-tricolore/",
+      "https://www.musei.re.it/collezioni/museo-del-tricolore/sala-napoleonica/dalla-repubblica-cispadana-alla-repubblica-cisalpina/bandiera-della-repubblica-cispadana/",
+      "https://www.quirinale.it/page/tricolore",
+      "https://it.wikipedia.org/wiki/Repubblica_Romana_(1849)",
+      "https://vive.cultura.gov.it/en/central-museum-risorgimento/what-see/flag-roman-republic-1849",
+      "https://en.wikipedia.org/wiki/Cispadane_Republic"
+    ]
+  },
+  {
+    "id": "roma-contemporanea",
+    "label": "Italia Contemporanea",
+    "yearRange": [1946, 2024],
+    "symbol": "Il Tricolore — bandiera della Repubblica Italiana (verde-bianco-rosso, senza stemma sabaudo)",
+    "description": "Il Tricolore della Repubblica Italiana: tre bande verticali uguali verde-bianco-rosso, senza stemma, come sancito dall'art. 12 della Costituzione del 1948.",
+    "colors": ["#008C45", "#F4F5F0", "#CD212A"],
+    "svg": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\">\n  <clipPath id=\"badgeClip\">\n    <rect x=\"2\" y=\"10\" width=\"60\" height=\"44\" rx=\"4\" ry=\"4\"/>\n  </clipPath>\n  <g clip-path=\"url(#badgeClip)\">\n    <rect x=\"2\" y=\"10\" width=\"20\" height=\"44\" fill=\"#008C45\"/>\n    <rect x=\"22\" y=\"10\" width=\"20\" height=\"44\" fill=\"#F4F5F0\"/>\n    <rect x=\"42\" y=\"10\" width=\"20\" height=\"44\" fill=\"#CD212A\"/>\n  </g>\n  <rect x=\"2\" y=\"10\" width=\"60\" height=\"44\" rx=\"4\" ry=\"4\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"1.5\" opacity=\"0.15\"/>\n</svg>",
+    "confidence": "documentato",
+    "sources": [
+      "Costituzione della Repubblica Italiana, Art. 12 (1948)",
+      "DLCPS 5 maggio 1948, n. 535 — istituzione dell'Emblema della Repubblica Italiana",
+      "DPCM 2003 (definizione tonalità Pantone ufficiali del Tricolore, verde 17-6153 / rosso 18-1662)",
+      "Legge 22 novembre 1988 n. 671 e successive norme su uso ed esposizione del Tricolore"
+    ]
+  }
+]

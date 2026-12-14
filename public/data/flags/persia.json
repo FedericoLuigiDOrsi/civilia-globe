@@ -1,0 +1,55 @@
+[
+  {
+    "id": "persia-achemenide",
+    "label": "Impero Achemenide",
+    "yearRange": [-550, -330],
+    "symbol": "Stendardo del Falco Reale — aquila dorata ad ali spiegate su una lunga asta (Drafš-e Shahbaz)",
+    "description": "Xenofonte descrive lo stendardo di Ciro il Grande come \"un'aquila dorata, ad ali spiegate, montata su una lunga asta\": lo stendardo reale achemenide, noto in antico persiano come Drafš-e Shahbaz (\"stendardo del falco reale\"). Segnava la posizione del Gran Re in battaglia — Senofonte lo cita anche a Cunassa, per Artaserse II. Ogni divisione dell'esercito achemenide aveva un proprio vessillo; questo era il simbolo dell'autorità regale. Nessuna immagine antica è sopravvissuta: la ricostruzione qui è basata solo sulla descrizione testuale greca, non su un reperto.",
+    "colors": ["#D4AF37", "#4B0082"],
+    "svg": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"30.5\" y=\"10\" width=\"3\" height=\"48\" fill=\"#4B0082\"/>\n  <polygon points=\"29,58 35,58 32,64\" fill=\"#4B0082\"/>\n  <g fill=\"#D4AF37\" stroke=\"#8B6914\" stroke-width=\"0.5\">\n    <ellipse cx=\"32\" cy=\"26\" rx=\"6\" ry=\"8\"/>\n    <path d=\"M26,22 C14,18 8,22 6,28 C12,26 18,27 25,29 Z\"/>\n    <path d=\"M38,22 C50,18 56,22 58,28 C52,26 46,27 39,29 Z\"/>\n    <path d=\"M28,32 L26,44 L30,40 L32,46 L34,40 L38,44 L36,32 Z\"/>\n  </g>\n  <circle cx=\"32\" cy=\"22\" r=\"1.4\" fill=\"#4B0082\"/>\n</svg>",
+    "confidence": "ricostruito",
+    "sources": [
+      "Xenofonte, Anabasi/Ciropedia, sulla descrizione dello stendardo di Ciro il Grande",
+      "https://www.iranicaonline.org/articles/derafs/"
+    ]
+  },
+  {
+    "id": "persia-qajar",
+    "label": "Dinastia Qajar",
+    "yearRange": [1789, 1925],
+    "symbol": "Leone e Sole dorati su tricolore verde-bianco-rosso (standardizzato dopo la rivoluzione costituzionale del 1906)",
+    "description": "Il Leone e Sole (un leone rampante con spada ricurva, sole alle spalle) accompagna la dinastia Qajar fin dal suo inizio su fondi di colore variabile; il tricolore verde-bianco-rosso con l'emblema dorato al centro della banda bianca si consolida dopo la rivoluzione costituzionale del 1906. È lo stesso impianto cromatico della bandiera iraniana attuale, con l'emblema poi sostituito nel 1980.",
+    "colors": ["#239F40", "#FFFFFF", "#DA0000", "#D4AF37"],
+    "svg": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"6\" y=\"6\" width=\"52\" height=\"15\" fill=\"#239F40\"/>\n  <rect x=\"6\" y=\"21\" width=\"52\" height=\"15\" fill=\"#FFFFFF\"/>\n  <rect x=\"6\" y=\"36\" width=\"52\" height=\"15\" fill=\"#DA0000\"/>\n  <rect x=\"6\" y=\"6\" width=\"52\" height=\"45\" fill=\"none\" stroke=\"#333\" stroke-width=\"1\"/>\n  <g transform=\"translate(32,28.5)\" fill=\"#D4AF37\" stroke=\"#8B6914\" stroke-width=\"0.4\">\n    <circle cx=\"6\" cy=\"-4\" r=\"3\"/>\n    <path d=\"M-9,4 C-9,-2 -4,-5 0,-3 C3,-1 4,2 2,5 C-1,7 -6,7 -9,4 Z\"/>\n    <rect x=\"1\" y=\"-2\" width=\"7\" height=\"1.3\" transform=\"rotate(-25 1 -2)\"/>\n  </g>\n</svg>",
+    "confidence": "documentato",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lion_and_Sun"
+    ]
+  },
+  {
+    "id": "persia-pahlavi",
+    "label": "Dinastia Pahlavi",
+    "yearRange": [1925, 1979],
+    "symbol": "Leone e Sole in versione stilizzata moderna, su tricolore verde-bianco-rosso",
+    "description": "Stesso impianto tricolore verde-bianco-rosso ereditato dalla fase costituzionale Qajar; il Leone e Sole viene ridisegnato in forma più stilizzata e moderna negli anni '70, usato su documenti ufficiali, francobolli e sulla bandiera nazionale fino alla rivoluzione del 1979. Sostituito dal nuovo emblema della Repubblica Islamica il 30 gennaio 1980.",
+    "colors": ["#239F40", "#FFFFFF", "#DA0000", "#D4AF37"],
+    "svg": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"6\" y=\"6\" width=\"52\" height=\"15\" fill=\"#239F40\"/>\n  <rect x=\"6\" y=\"21\" width=\"52\" height=\"15\" fill=\"#FFFFFF\"/>\n  <rect x=\"6\" y=\"36\" width=\"52\" height=\"15\" fill=\"#DA0000\"/>\n  <rect x=\"6\" y=\"6\" width=\"52\" height=\"45\" fill=\"none\" stroke=\"#333\" stroke-width=\"1\"/>\n  <g transform=\"translate(32,28.5)\" fill=\"#D4AF37\" stroke=\"#8B6914\" stroke-width=\"0.3\">\n    <circle cx=\"5\" cy=\"-5\" r=\"2.6\"/>\n    <path d=\"M-8,3 C-6,-3 -1,-4 2,-2 L4,4 C1,6 -5,6 -8,3 Z\"/>\n    <rect x=\"2\" y=\"-1\" width=\"6.5\" height=\"1.1\" transform=\"rotate(-20 2 -1)\"/>\n  </g>\n</svg>",
+    "confidence": "documentato",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lion_and_Sun"
+    ]
+  },
+  {
+    "id": "iran-repubblica-islamica",
+    "label": "Repubblica Islamica dell'Iran",
+    "yearRange": [1980, 2024],
+    "symbol": "Tricolore verde-bianco-rosso con emblema rosso di Allah al centro e Takbir ripetuto 22 volte ai bordi",
+    "description": "Stesso tricolore verde-bianco-rosso, ma il Leone e Sole è sostituito dal nuovo emblema (quattro mezzelune e una spada sormontati da una shadda, a comporre stilizzata la parola Allah) disegnato da Hamid Nadimi. Lungo i bordi tra le bande verde/rosso e quella bianca corre il Takbir in cufico bianco, ripetuto 11 volte per lato (22 in totale, in riferimento al 22 Bahman, data della rivoluzione). Adottata nel luglio 1980.",
+    "colors": ["#239F40", "#FFFFFF", "#DA0000"],
+    "svg": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"6\" y=\"6\" width=\"52\" height=\"15\" fill=\"#239F40\"/>\n  <rect x=\"6\" y=\"21\" width=\"52\" height=\"15\" fill=\"#FFFFFF\"/>\n  <rect x=\"6\" y=\"36\" width=\"52\" height=\"15\" fill=\"#DA0000\"/>\n  <rect x=\"6\" y=\"6\" width=\"52\" height=\"45\" fill=\"none\" stroke=\"#333\" stroke-width=\"1\"/>\n  <g fill=\"#FFFFFF\">\n    <rect x=\"10\" y=\"19.3\" width=\"2.2\" height=\"1.4\"/><rect x=\"15\" y=\"19.3\" width=\"2.2\" height=\"1.4\"/><rect x=\"20\" y=\"19.3\" width=\"2.2\" height=\"1.4\"/><rect x=\"25\" y=\"19.3\" width=\"2.2\" height=\"1.4\"/><rect x=\"30\" y=\"19.3\" width=\"2.2\" height=\"1.4\"/><rect x=\"35\" y=\"19.3\" width=\"2.2\" height=\"1.4\"/><rect x=\"40\" y=\"19.3\" width=\"2.2\" height=\"1.4\"/><rect x=\"45\" y=\"19.3\" width=\"2.2\" height=\"1.4\"/><rect x=\"50\" y=\"19.3\" width=\"2.2\" height=\"1.4\"/>\n    <rect x=\"10\" y=\"35.3\" width=\"2.2\" height=\"1.4\"/><rect x=\"15\" y=\"35.3\" width=\"2.2\" height=\"1.4\"/><rect x=\"20\" y=\"35.3\" width=\"2.2\" height=\"1.4\"/><rect x=\"25\" y=\"35.3\" width=\"2.2\" height=\"1.4\"/><rect x=\"30\" y=\"35.3\" width=\"2.2\" height=\"1.4\"/><rect x=\"35\" y=\"35.3\" width=\"2.2\" height=\"1.4\"/><rect x=\"40\" y=\"35.3\" width=\"2.2\" height=\"1.4\"/><rect x=\"45\" y=\"35.3\" width=\"2.2\" height=\"1.4\"/><rect x=\"50\" y=\"35.3\" width=\"2.2\" height=\"1.4\"/>\n  </g>\n  <g transform=\"translate(32,28.5)\" fill=\"#DA0000\">\n    <path d=\"M-3,-4 A3,3 0 1 0 -3,2 A4,4 0 1 1 -3,-4 Z\"/>\n    <path d=\"M3,-4 A3,3 0 1 1 3,2 A4,4 0 1 0 3,-4 Z\"/>\n    <rect x=\"-1\" y=\"-1\" width=\"2\" height=\"7\"/>\n    <rect x=\"-4\" y=\"-6\" width=\"8\" height=\"1.6\"/>\n  </g>\n</svg>",
+    "confidence": "documentato",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flag_of_Iran"
+    ]
+  }
+]

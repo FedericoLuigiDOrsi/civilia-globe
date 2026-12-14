@@ -1,0 +1,29 @@
+[
+  {
+    "id": "bisanzio",
+    "label": "Impero Bizantino",
+    "yearRange": [330, 1453],
+    "symbol": "Croce tetragrammatica dorata su campo rosso (stendardo paleologo, XIV-XV secolo)",
+    "description": "Croce dorata con quattro lettere greche beta (Β) negli angoli, su campo rosso — lo stendardo imperiale del periodo paleologo, descritto da Pseudo-Kodinos come il vessillo imperiale per eccellenza. Le quattro beta sono probabilmente un'iscrizione abbreviata (letta anche come firesteel/acciarini nelle interpretazioni più antiche), il cui significato esatto resta dibattuto tra gli storici. Stessa combinazione oro-su-rosso della più nota aquila bicipite bizantina.",
+    "colors": ["#8B0000", "#D4AF37"],
+    "svg": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"6\" y=\"6\" width=\"52\" height=\"52\" rx=\"3\" fill=\"#8B0000\" stroke=\"#D4AF37\" stroke-width=\"2\"/>\n  <rect x=\"29\" y=\"12\" width=\"6\" height=\"40\" fill=\"#D4AF37\"/>\n  <rect x=\"12\" y=\"29\" width=\"40\" height=\"6\" fill=\"#D4AF37\"/>\n  <text x=\"20.5\" y=\"23\" text-anchor=\"middle\" font-family=\"Georgia, serif\" font-weight=\"bold\" font-size=\"9\" fill=\"#D4AF37\">B</text>\n  <text x=\"43.5\" y=\"23\" text-anchor=\"middle\" font-family=\"Georgia, serif\" font-weight=\"bold\" font-size=\"9\" fill=\"#D4AF37\">B</text>\n  <text x=\"20.5\" y=\"46\" text-anchor=\"middle\" font-family=\"Georgia, serif\" font-weight=\"bold\" font-size=\"9\" fill=\"#D4AF37\">B</text>\n  <text x=\"43.5\" y=\"46\" text-anchor=\"middle\" font-family=\"Georgia, serif\" font-weight=\"bold\" font-size=\"9\" fill=\"#D4AF37\">B</text>\n</svg>",
+    "confidence": "documentato",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Byzantine_flags_and_insignia",
+      "Pseudo-Kodinos, De Officiis (XIV secolo), sullo stendardo imperiale paleologo"
+    ]
+  },
+  {
+    "id": "ottomani",
+    "label": "Impero Ottomano",
+    "yearRange": [1299, 1922],
+    "symbol": "Bandiera rossa con mezzaluna e stella bianche (adottata ufficialmente nel 1844)",
+    "description": "Campo rosso con mezzaluna crescente e stella a cinque punte in bianco. Un decreto del 1793 già richiedeva questa combinazione per le navi della marina ottomana; la versione con stella a cinque punte fu adottata ufficialmente come bandiera nazionale ottomana nel 1844, nell'ambito delle riforme Tanzimat. Il disegno è l'antenato diretto dell'attuale bandiera turca.",
+    "colors": ["#E30A17", "#FFFFFF"],
+    "svg": "<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"6\" y=\"6\" width=\"52\" height=\"52\" rx=\"3\" fill=\"#E30A17\" stroke=\"#8B0000\" stroke-width=\"1.5\"/>\n  <circle cx=\"27\" cy=\"32\" r=\"11\" fill=\"#FFFFFF\"/>\n  <circle cx=\"31\" cy=\"32\" r=\"9\" fill=\"#E30A17\"/>\n  <path d=\"M42,27 L43.2,30.8 L47.2,30.8 L44,33.1 L45.2,37 L42,34.6 L38.8,37 L40,33.1 L36.8,30.8 L40.8,30.8 Z\" fill=\"#FFFFFF\"/>\n</svg>",
+    "confidence": "documentato",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ottoman_flag"
+    ]
+  }
+]

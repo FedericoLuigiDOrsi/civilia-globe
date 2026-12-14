@@ -1,0 +1,82 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "rome_early",
+        "name": "Roman Republic",
+        "start_year": -500,
+        "end_year": -146,
+        "color": "#e11d48"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [10.5, 43.5],
+            [13.5, 43.5],
+            [14.5, 40.5],
+            [12.5, 40.5],
+            [10.5, 43.5]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "carthage",
+        "name": "Carthaginian Empire",
+        "start_year": -500,
+        "end_year": -146,
+        "color": "#8b5cf6"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [8.5, 37.5],
+            [11.5, 37.5],
+            [11.5, 35.0],
+            [8.5, 35.0],
+            [8.5, 37.5]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "rome_expanded",
+        "name": "Roman Republic",
+        "start_year": -145,
+        "end_year": 0,
+        "color": "#be123c"
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [10.5, 43.5],
+              [13.5, 43.5],
+              [14.5, 40.5],
+              [12.5, 40.5],
+              [10.5, 43.5]
+            ]
+          ],
+          [
+            [
+              [8.5, 37.5],
+              [11.5, 37.5],
+              [11.5, 35.0],
+              [8.5, 35.0],
+              [8.5, 37.5]
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
