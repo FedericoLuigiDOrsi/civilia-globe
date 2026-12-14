@@ -1,4 +1,10 @@
-<h1 align="center">🏛️ Civilia</h1>
+<h1 align="center">Civilia</h1>
+
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/img/hero-light.svg">
+  <img src="docs/img/hero-light.svg" alt="Civilia: every state alive in the same year, on one globe. Scrub through 5,000 years." width="100%">
+</picture></p>
 
 <p align="center"><b>Scrub through more than 5,000 years and see every state that existed in the same year, together on one globe.</b></p>
 
@@ -13,6 +19,28 @@
 History is usually told one people at a time: Rome, then Byzantium, then the Ottomans. Civilia changes the unit from the people to the **instant**. You move the time machine and everything that coexisted in that year shows up at once, from 3400 BC to today.
 
 The feeling it aims for: *everyone was alive at the same time, and nobody knew.*
+
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/img/stats-light.svg">
+  <img src="docs/img/stats-light.svg" alt="Civilia in three numbers: more than 5,000 years on one timeline, territories sliced into 50-year buckets, zero servers to keep running." width="100%">
+</picture></p>
+
+## How it works
+
+A build script turns one large open dataset into small static files; the browser reads them and draws the globe. There is no server to run.
+
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/how-it-works-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/img/how-it-works-light.svg">
+  <img src="docs/img/how-it-works-light.svg" alt="Pipeline: the Cliopatria source (165 MB) goes through a build script that slices it into 50-year buckets, which become static data in public/data, which the react-globe.gl globe reads." width="100%">
+</picture></p>
+
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/zoom-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/img/zoom-light.svg">
+  <img src="docs/img/zoom-light.svg" alt="Three zoom levels. Context: a visitor uses Civilia, which reads Cliopatria. Containers: build script, static data, globe app. Components: time ruler, globe, cards and style switch inside the globe app." width="100%">
+</picture></p>
 
 ## What you can do
 
@@ -50,5 +78,13 @@ npm run dev   # http://localhost:3000
 - Territories: **Cliopatria**, Seshat Global History Databank, CC BY 4.0, sliced into 50-year buckets by `scripts/build-cliopatria.mjs` (the 165 MB source is not in the repository).
 - Historiographic confidence for a few states: **AtlasPI**, Apache-2.0, matched by hand.
 - Land dots: **Natural Earth** 1:110m, public domain. Globe textures: `three-globe` examples.
+
+## Status and limits
+
+- Work in progress: a personal project, not a product.
+- Borders carried forward from an older snapshot are drawn desaturated, so you can tell them from documented ones.
+- AI-painted scenes are reconstructions, not records.
+- The 165 MB source dataset is not in the repository; the header of `scripts/build-cliopatria.mjs` names the expected input file.
+- The reasoning documents (`PRODUCT.md`, `DESIGN.md`, `docs/adr/`) are in Italian.
 
 <p align="center"><sub>Personal project by Federico Luigi D'Orsi · work in progress</sub></p>
